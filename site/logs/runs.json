@@ -38,5 +38,17 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-01T20:14:05.739Z",
+    "durationSec": 0,
+    "simulation": true,
+    "site": true,
+    "video": null,
+    "published": [],
+    "errors": [
+      "Fabrication de la vidéo du jour : [2026-12-01 20:14:05.831] [piper] [error] \"aɪ\" is not a single codepoint (ids=161,) terminate called after throwing an instance of 'std::runtime_error'   what():  Phonemes must be one codepoint (phoneme id map)"
+    ],
+    "ok": false
   }
 ]
