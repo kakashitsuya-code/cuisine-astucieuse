@@ -49,8 +49,12 @@ jobs:
       - name: Installer les polices (texte et émojis)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core fonts-noto-color-emoji
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
       - name: Installer Piper (synthèse vocale)
-        run: python3 -m pip install --quiet --user piper-tts
+        run: python3 -m pip install --quiet piper-tts
 
       - name: Récupérer la voix française (cache)
         id: piper-cache
