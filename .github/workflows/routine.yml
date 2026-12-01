@@ -23,9 +23,9 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  PIPER_DIR: /home/runner/piper
-  PIPER_BIN: /home/runner/piper/piper
-  PIPER_MODEL: /home/runner/piper/fr_FR-siwis-medium.onnx
+  PIPER_DIR: /home/runner/piper-voix
+  PIPER_CMD: python3 -m piper
+  PIPER_MODEL: /home/runner/piper-voix/fr_FR-siwis-medium.onnx
 
 jobs:
   routine:
@@ -49,20 +49,28 @@ jobs:
       - name: Installer les polices (texte et émojis)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core fonts-noto-color-emoji
 
+      - name: Installer Piper (synthèse vocale)
+        run: python3 -m pip install --quiet --user piper-tts
+
       - name: Récupérer la voix française (cache)
         id: piper-cache
         uses: actions/cache@v4
         with:
-          path: /home/runner/piper
-          key: piper-2023.11.14-2-fr_FR-siwis-medium
+          path: /home/runner/piper-voix
+          key: voix-fr_FR-siwis-medium-v1
 
-      - name: Télécharger la voix française (Piper)
+      - name: Télécharger la voix française
         if: steps.piper-cache.outputs.cache-hit != 'true'
         run: |
-          curl -sSL https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_linux_x86_64.tar.gz | tar xz -C /home/runner
+          mkdir -p "$PIPER_DIR"
           base=https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium
           curl -sSL -o "$PIPER_DIR/fr_FR-siwis-medium.onnx" "$base/fr_FR-siwis-medium.onnx"
           curl -sSL -o "$PIPER_DIR/fr_FR-siwis-medium.onnx.json" "$base/fr_FR-siwis-medium.onnx.json"
+
+      - name: Tester la voix
+        run: |
+          python3 -m piper -m "$PIPER_MODEL" -f /tmp/test-voix.wav -- "Bonjour, ceci est un test de la voix."
+          ls -l /tmp/test-voix.wav
 
       - name: Lancer la routine
         id: run

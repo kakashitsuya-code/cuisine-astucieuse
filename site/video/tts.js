@@ -7,18 +7,25 @@ const path = require("path");
 const { execFileSync } = require("child_process");
 
 function synthesize(texts, dir) {
-  if (process.env.PIPER_BIN && process.env.PIPER_MODEL) return synthesizePiper(texts, dir);
+  if (process.env.PIPER_CMD && process.env.PIPER_MODEL) return synthesizePiper(texts, dir);
   if (process.platform === "win32") return synthesizeWindows(texts, dir);
-  throw new Error("Aucune voix disponible : définissez PIPER_BIN et PIPER_MODEL.");
+  throw new Error("Aucune voix disponible : définissez PIPER_CMD et PIPER_MODEL.");
 }
 
+// Piper récent (paquet Python « piper-tts »), par ex. PIPER_CMD="python3 -m piper".
 function synthesizePiper(texts, dir) {
-  return texts.map((text, i) => {
+  const [cmd, ...pre] = process.env.PIPER_CMD.split(" ");
+  const speed = process.env.PIPER_SPEED || "0.92";
+  return texts.map((raw, i) => {
     const file = path.join(dir, `voice-${i}.wav`);
-    execFileSync(process.env.PIPER_BIN, ["--model", process.env.PIPER_MODEL, "--length_scale", process.env.PIPER_SPEED || "0.92", "--output_file", file], {
-      input: text.replace(/\s+/g, " ").trim() + "\n",
-      stdio: ["pipe", "ignore", "pipe"],
-    });
+    const text = raw.replace(/\s+/g, " ").trim();
+    const base = [...pre, "-m", process.env.PIPER_MODEL, "-f", file];
+    try {
+      execFileSync(cmd, [...base, "--length-scale", speed, "--", text], { stdio: ["ignore", "ignore", "pipe"] });
+    } catch (e) {
+      // Si l'option de vitesse n'est pas reconnue, on réessaie à la vitesse normale.
+      execFileSync(cmd, [...base, "--", text], { stdio: ["ignore", "ignore", "pipe"] });
+    }
     return file;
   });
 }
