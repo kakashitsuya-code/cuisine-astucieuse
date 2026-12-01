@@ -47,7 +47,8 @@ function buyButton(p, label = "Voir le prix sur Amazon.fr") {
   return `<a class="btn" href="${esc(affiliateLink(p))}" target="_blank" rel="sponsored nofollow noopener">${label} →</a>`;
 }
 
-const priceNote = `Prix TTC indicatif constaté le ${dateCourte(today)}, susceptible d'évoluer.`;
+// Tant que les prix ne viennent pas de l'API Amazon, ce sont des estimations : on l'indique clairement.
+const priceNote = `Prix TTC indicatifs (estimation au ${dateCourte(today)}). Le prix exact et à jour est affiché sur Amazon.fr.`;
 
 function jsonLd(obj) {
   return `<script type="application/ld+json">${JSON.stringify(obj)}</script>`;
@@ -353,7 +354,7 @@ write(
 <h2>Liens affiliés et publicité</h2>
 <p>Ce site contient des liens affiliés, notamment vers Amazon.fr. En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises. Ces liens n'entraînent aucun surcoût pour l'acheteur.</p>
 <h2>Prix et disponibilité</h2>
-<p>Les prix sont indiqués TTC, en euros, à titre indicatif et à la date mentionnée. Seuls le prix et la disponibilité affichés sur le site du vendeur au moment de l'achat font foi. La vente, la livraison, les retours et la garantie relèvent exclusivement du vendeur.</p>
+<p>Les prix sont indiqués TTC, en euros, à titre indicatif : ce sont des estimations qui peuvent différer du prix réel. Seuls le prix et la disponibilité affichés sur le site du vendeur au moment de l'achat font foi. La vente, la livraison, les retours et la garantie relèvent exclusivement du vendeur.</p>
 <h2>Données personnelles</h2>
 <p>Voir notre <a href="confidentialite.html">politique de confidentialité</a>.</p>`,
   })

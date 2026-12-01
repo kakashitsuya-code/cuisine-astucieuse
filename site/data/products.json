@@ -1,37 +1,1161 @@
 [
-  { "id": "mandoline-reglable", "name": "Mandoline de cuisine réglable", "category": "preparation", "price": 24.99, "emoji": "🥒", "score": 9.1, "search": "mandoline cuisine réglable", "short": "Des tranches fines et régulières en quelques secondes.", "description": "La mandoline permet de trancher concombres, pommes de terre ou oignons avec une épaisseur parfaitement régulière. Idéale pour les gratins, les chips maison et les salades.", "pros": ["Épaisseur réglable", "Gain de temps énorme", "Se range à plat"], "cons": ["Utiliser toujours le pare-doigts fourni"] },
-  { "id": "hachoir-manuel-tirette", "name": "Hachoir manuel à tirette", "category": "preparation", "price": 14.99, "emoji": "🧅", "score": 8.7, "search": "hachoir manuel tirette", "short": "Oignons, ail et herbes hachés sans larmes ni électricité.", "description": "On tire la cordelette quelques fois et les lames tournent pour hacher finement. Parfait pour les oignons, l'ail, le persil ou une sauce express.", "pros": ["Sans électricité", "Compact", "Passe au lave-vaisselle"], "cons": ["Petite capacité"] },
-  { "id": "eplucheur-julienne", "name": "Éplucheur 3 en 1 avec julienne", "category": "preparation", "price": 9.99, "emoji": "🥕", "score": 8.4, "search": "éplucheur 3 en 1 julienne", "short": "Éplucher, faire des juliennes et des rubans avec un seul outil.", "description": "Un éplucheur à lame rotative avec deux têtes supplémentaires pour faire des juliennes de carottes ou des rubans de courgette.", "pros": ["Très petit prix", "Trois usages", "Lames inox"], "cons": ["Les têtes se perdent facilement"] },
-  { "id": "spiraliseur-legumes", "name": "Spiraliseur de légumes", "category": "preparation", "price": 19.99, "emoji": "🥬", "score": 8.2, "search": "spiraliseur légumes", "short": "Des spaghettis de courgette ou de carotte en un tour de main.", "description": "Transformez vos légumes en spirales pour des plats légers et colorés. Plusieurs lames pour varier les épaisseurs.", "pros": ["Repas plus légers", "Amusant pour les enfants", "Plusieurs lames"], "cons": ["Encombrant à ranger"] },
-  { "id": "planche-decouper-bambou", "name": "Planche à découper en bambou avec rigole", "category": "preparation", "price": 22.90, "emoji": "🪵", "score": 8.6, "search": "planche à découper bambou rigole", "short": "Solide, hygiénique et elle retient le jus.", "description": "Le bambou est dur, naturellement résistant et doux pour les couteaux. La rigole récupère le jus des viandes et des fruits.", "pros": ["Durable", "Préserve les couteaux", "Rigole anti-débordement"], "cons": ["À huiler de temps en temps"] },
-
-  { "id": "friteuse-sans-huile", "name": "Friteuse sans huile 5 litres", "category": "cuisson", "price": 79.99, "emoji": "🍟", "score": 9.4, "search": "friteuse sans huile 5 litres", "short": "Frites croustillantes avec une cuillère d'huile seulement.", "description": "La friteuse à air chaud cuit frites, poulet, légumes et même gâteaux avec très peu de matière grasse. Un des appareils les plus populaires de ces dernières années.", "pros": ["Beaucoup moins gras", "Cuisson rapide", "Facile à nettoyer"], "cons": ["Prend de la place sur le plan de travail"] },
-  { "id": "thermometre-cuisson", "name": "Thermomètre de cuisson numérique", "category": "cuisson", "price": 12.99, "emoji": "🌡️", "score": 8.9, "search": "thermomètre cuisson numérique sonde", "short": "Une viande cuite parfaitement à cœur, à chaque fois.", "description": "La sonde affiche la température en quelques secondes. Fini la viande trop cuite ou pas assez : on sait exactement où on en est.", "pros": ["Lecture rapide", "Petit prix", "Utile aussi pour la pâtisserie"], "cons": ["Fonctionne sur pile"] },
-  { "id": "cuiseur-oeufs", "name": "Cuiseur à œufs électrique", "category": "cuisson", "price": 21.99, "emoji": "🥚", "score": 8.1, "search": "cuiseur oeufs électrique", "short": "Œufs coque, mollets ou durs, sans surveiller la casserole.", "description": "On ajoute l'eau selon la cuisson voulue, on pose les œufs, et l'appareil s'arrête tout seul quand c'est prêt.", "pros": ["Résultat toujours identique", "Arrêt automatique", "Jusqu'à 7 œufs"], "cons": ["Appareil à usage unique"] },
-  { "id": "poele-antiadhesive", "name": "Poêle antiadhésive 28 cm tous feux", "category": "cuisson", "price": 34.90, "emoji": "🍳", "score": 8.8, "search": "poêle antiadhésive 28 cm induction", "short": "Rien n'attache, même avec très peu de matière grasse.", "description": "Une bonne poêle antiadhésive compatible induction est la base de toute cuisine. Fond épais pour une chaleur bien répartie.", "pros": ["Compatible induction", "Chauffe uniformément", "Facile à laver"], "cons": ["Éviter les ustensiles en métal"] },
-  { "id": "cuiseur-vapeur", "name": "Cuiseur vapeur 3 étages", "category": "cuisson", "price": 39.99, "emoji": "🥦", "score": 8.3, "search": "cuiseur vapeur 3 étages", "short": "Légumes, poisson et riz cuits en même temps, sans graisse.", "description": "Trois paniers superposés pour cuire tout un repas sain d'un coup. Les légumes gardent leur couleur et leur goût.", "pros": ["Cuisine saine", "Repas complet en une fois", "Minuteur intégré"], "cons": ["Encombrant"] },
-
-  { "id": "boites-hermetiques-verre", "name": "Lot de boîtes hermétiques en verre", "category": "rangement", "price": 32.99, "emoji": "🫙", "score": 9.0, "search": "boîtes hermétiques verre lot", "short": "Conserver, réchauffer et servir dans la même boîte.", "description": "Des boîtes en verre avec couvercles à clips, utilisables au micro-ondes, au four et au congélateur. Idéales pour préparer ses repas à l'avance.", "pros": ["Ne garde pas les odeurs", "Va au four", "Étanche"], "cons": ["Plus lourd que le plastique"] },
-  { "id": "machine-sous-vide", "name": "Machine sous vide alimentaire", "category": "rangement", "price": 45.99, "emoji": "🥩", "score": 8.5, "search": "machine sous vide alimentaire", "short": "Des aliments qui se conservent jusqu'à 5 fois plus longtemps.", "description": "En retirant l'air, la mise sous vide ralentit fortement l'altération des aliments. Parfait pour la viande, le fromage ou les restes.", "pros": ["Moins de gaspillage", "Économies sur les courses", "Protège du givre au congélateur"], "cons": ["Il faut acheter des sacs spécifiques"] },
-  { "id": "distributeur-cereales", "name": "Distributeur de céréales et de riz", "category": "rangement", "price": 27.50, "emoji": "🍚", "score": 7.9, "search": "distributeur céréales riz", "short": "Une portion parfaite d'un simple tour de bouton.", "description": "Un distributeur transparent qui garde céréales, riz ou légumineuses à l'abri de l'air et sert la bonne quantité.", "pros": ["Joli sur le plan de travail", "Garde le croquant", "Dosage facile"], "cons": ["Démontage un peu long pour le nettoyer"] },
-  { "id": "etagere-placard", "name": "Étagère extensible pour placard", "category": "rangement", "price": 18.99, "emoji": "🗄️", "score": 8.0, "search": "étagère extensible placard cuisine", "short": "Doublez l'espace dans vos placards en 30 secondes.", "description": "Une étagère qui s'ajuste à la largeur du placard pour créer un deuxième niveau. Sans vis, sans outil.", "pros": ["Sans installation", "Largeur réglable", "Gain de place immédiat"], "cons": ["Charge limitée"] },
-  { "id": "pinces-sacs", "name": "Pinces de fermeture pour sachets", "category": "rangement", "price": 7.99, "emoji": "📎", "score": 7.8, "search": "pinces fermeture sachets alimentaires", "short": "Chips, café et farine restent frais une fois ouverts.", "description": "Un lot de pinces solides pour refermer les paquets entamés. Un petit objet que l'on finit par utiliser tous les jours.", "pros": ["Très petit prix", "Couleurs variées", "Solides"], "cons": ["Rien de révolutionnaire"] },
-
-  { "id": "balance-cuisine", "name": "Balance de cuisine numérique", "category": "patisserie", "price": 13.99, "emoji": "⚖️", "score": 9.2, "search": "balance cuisine numérique précise", "short": "La précision au gramme près, indispensable en pâtisserie.", "description": "En pâtisserie, la réussite tient aux bonnes quantités. Fonction tare pour peser plusieurs ingrédients dans le même bol.", "pros": ["Précise au gramme", "Fonction tare", "Fine et légère"], "cons": ["Fonctionne sur pile"] },
-  { "id": "moules-silicone", "name": "Moules à muffins en silicone", "category": "patisserie", "price": 15.99, "emoji": "🧁", "score": 8.4, "search": "moules muffins silicone", "short": "Démoulage parfait, sans beurre ni papier.", "description": "Le silicone se plie pour démouler muffins, cupcakes et flans sans les abîmer. Résiste au four et au congélateur.", "pros": ["Démoulage facile", "Réutilisable à l'infini", "Lave-vaisselle"], "cons": ["Poser sur une plaque pour l'enfourner"] },
-  { "id": "fouet-electrique", "name": "Batteur électrique à main", "category": "patisserie", "price": 29.99, "emoji": "🥣", "score": 8.6, "search": "batteur électrique main", "short": "Blancs en neige et crème fouettée en deux minutes.", "description": "Plusieurs vitesses, des fouets et des crochets pétrisseurs : l'outil de base pour monter des blancs, une crème ou une pâte à crêpes.", "pros": ["Plusieurs vitesses", "Fouets et crochets inclus", "Léger"], "cons": ["Un peu bruyant"] },
-  { "id": "tapis-cuisson", "name": "Tapis de cuisson en silicone", "category": "patisserie", "price": 11.99, "emoji": "🍪", "score": 8.7, "search": "tapis cuisson silicone", "short": "Remplace le papier sulfurisé pour des centaines de fournées.", "description": "Rien n'attache sur ce tapis réutilisable : cookies, macarons ou légumes rôtis. Économique et écologique.", "pros": ["Réutilisable", "Antiadhésif", "Économise le papier cuisson"], "cons": ["Ne pas couper dessus"] },
-  { "id": "poche-douilles", "name": "Poche à douille et 12 douilles", "category": "patisserie", "price": 9.99, "emoji": "🎂", "score": 8.0, "search": "poche à douille kit douilles", "short": "Des décorations de gâteaux dignes d'une pâtisserie.", "description": "Un kit complet pour décorer gâteaux, cupcakes et desserts. Plusieurs formes de douilles pour varier les motifs.", "pros": ["Kit complet", "Petit prix", "Idéal pour débuter"], "cons": ["Demande un peu d'entraînement"] },
-
-  { "id": "mousseur-lait", "name": "Mousseur à lait électrique", "category": "cafe-boissons", "price": 15.99, "emoji": "🥛", "score": 8.8, "search": "mousseur à lait électrique", "short": "Un cappuccino maison en 20 secondes.", "description": "Un petit fouet à pile qui transforme le lait en mousse onctueuse. Le moyen le moins cher de se faire un latte maison.", "pros": ["Très bon rapport qualité-prix", "Compact", "Rapide"], "cons": ["Fonctionne sur pile"] },
-  { "id": "cafetiere-piston", "name": "Cafetière à piston 1 litre", "category": "cafe-boissons", "price": 24.90, "emoji": "☕", "score": 8.5, "search": "cafetière à piston 1 litre inox", "short": "Un café riche et parfumé, sans capsule ni filtre.", "description": "La cafetière à piston (dite « french press ») révèle tous les arômes du café moulu. Simple, sans électricité et sans déchets.", "pros": ["Sans capsule", "Café très aromatique", "Fonctionne aussi pour le thé"], "cons": ["Un peu de marc au fond de la tasse"] },
-  { "id": "moulin-cafe-electrique", "name": "Moulin à café électrique", "category": "cafe-boissons", "price": 22.99, "emoji": "🫘", "score": 8.2, "search": "moulin à café électrique", "short": "Du café fraîchement moulu, beaucoup plus parfumé.", "description": "Le café moulu juste avant l'infusion garde tous ses arômes. Fonctionne aussi pour les épices.", "pros": ["Café plus aromatique", "Moud aussi les épices", "Rapide"], "cons": ["Mouture pas parfaitement régulière"] },
-  { "id": "blender-portable", "name": "Blender portable rechargeable", "category": "cafe-boissons", "price": 29.99, "emoji": "🥤", "score": 8.3, "search": "blender portable rechargeable usb", "short": "Smoothies et jus frais n'importe où, rechargeable en USB.", "description": "Un mini-mixeur qui sert aussi de gourde. On mixe ses fruits le matin et on emporte son smoothie au travail.", "pros": ["Rechargeable USB", "Transportable", "Facile à rincer"], "cons": ["Petite contenance"] },
-  { "id": "bouilloire-temperature", "name": "Bouilloire à température réglable", "category": "cafe-boissons", "price": 44.99, "emoji": "🫖", "score": 8.6, "search": "bouilloire température réglable", "short": "La bonne température pour chaque thé et pour le café.", "description": "Le thé vert, le thé noir et le café ne s'infusent pas à la même température. Cette bouilloire permet de choisir et de maintenir la chaleur.", "pros": ["Plusieurs températures", "Maintien au chaud", "Chauffe vite"], "cons": ["Plus chère qu'une bouilloire classique"] },
-
-  { "id": "brosse-distributrice", "name": "Brosse vaisselle à réservoir de savon", "category": "nettoyage", "price": 8.99, "emoji": "🧽", "score": 8.1, "search": "brosse vaisselle distributeur savon", "short": "Le liquide vaisselle intégré dans le manche.", "description": "On remplit le manche de liquide vaisselle et on appuie pour doser. Moins de gaspillage et des mains plus propres.", "pros": ["Dosage facile", "Têtes remplaçables", "Petit prix"], "cons": ["Le manche peut goutter"] },
-  { "id": "egouttoir-pliable", "name": "Égouttoir à vaisselle pliable sur évier", "category": "nettoyage", "price": 23.99, "emoji": "🍽️", "score": 8.5, "search": "égouttoir vaisselle enroulable évier", "short": "Un égouttoir qui s'enroule et disparaît après usage.", "description": "Posé au-dessus de l'évier, il sert d'égouttoir, de support pour laver les légumes ou de dessous-de-plat. Il s'enroule pour se ranger.", "pros": ["Libère le plan de travail", "Polyvalent", "Se range dans un tiroir"], "cons": ["Dépend de la largeur de l'évier"] },
-  { "id": "nettoyeur-micro-ondes", "name": "Nettoyeur de micro-ondes à vapeur", "category": "nettoyage", "price": 6.99, "emoji": "😤", "score": 7.9, "search": "nettoyeur micro-ondes vapeur", "short": "Un micro-ondes propre sans frotter, avec de l'eau et du vinaigre.", "description": "On le remplit d'eau et de vinaigre, on lance le micro-ondes quelques minutes, et la vapeur décolle toutes les salissures.", "pros": ["Sans produit chimique", "Très petit prix", "Amusant à utiliser"], "cons": ["Usage unique"] },
-  { "id": "lavettes-microfibre", "name": "Lot de lavettes microfibre", "category": "nettoyage", "price": 12.99, "emoji": "🧻", "score": 8.4, "search": "lavettes microfibre cuisine lot", "short": "Remplacent l'essuie-tout, lavables des centaines de fois.", "description": "La microfibre capte la graisse et la poussière avec juste de l'eau. Un lot dure des mois et fait économiser beaucoup d'essuie-tout.", "pros": ["Économique", "Écologique", "Très absorbant"], "cons": ["Éviter l'adoucissant au lavage"] },
-  { "id": "poubelle-tri", "name": "Poubelle de tri à double compartiment", "category": "nettoyage", "price": 49.99, "emoji": "♻️", "score": 8.2, "search": "poubelle tri double compartiment cuisine", "short": "Trier ses déchets sans encombrer la cuisine.", "description": "Deux bacs dans une seule poubelle à pédale : un pour les ordures, un pour le recyclable. Couvercle à fermeture douce.", "pros": ["Tri facilité", "Fermeture silencieuse", "Bacs amovibles"], "cons": ["Plus encombrante qu'une poubelle simple"] }
+  {
+    "id": "mandoline-reglable",
+    "name": "Mandoline de cuisine réglable",
+    "category": "preparation",
+    "price": 24.99,
+    "emoji": "🥒",
+    "score": 9.1,
+    "search": "mandoline cuisine réglable",
+    "short": "Des tranches fines et régulières en quelques secondes.",
+    "description": "La mandoline permet de trancher concombres, pommes de terre ou oignons avec une épaisseur parfaitement régulière. Idéale pour les gratins, les chips maison et les salades.",
+    "pros": [
+      "Épaisseur réglable",
+      "Gain de temps énorme",
+      "Se range à plat"
+    ],
+    "cons": [
+      "Utiliser toujours le pare-doigts fourni"
+    ]
+  },
+  {
+    "id": "hachoir-manuel-tirette",
+    "name": "Hachoir manuel à tirette",
+    "category": "preparation",
+    "price": 14.99,
+    "emoji": "🧅",
+    "score": 8.7,
+    "search": "hachoir manuel tirette",
+    "short": "Oignons, ail et herbes hachés sans larmes ni électricité.",
+    "description": "On tire la cordelette quelques fois et les lames tournent pour hacher finement. Parfait pour les oignons, l'ail, le persil ou une sauce express.",
+    "pros": [
+      "Sans électricité",
+      "Compact",
+      "Passe au lave-vaisselle"
+    ],
+    "cons": [
+      "Petite capacité"
+    ]
+  },
+  {
+    "id": "eplucheur-julienne",
+    "name": "Éplucheur 3 en 1 avec julienne",
+    "category": "preparation",
+    "price": 9.99,
+    "emoji": "🥕",
+    "score": 8.4,
+    "search": "éplucheur 3 en 1 julienne",
+    "short": "Éplucher, faire des juliennes et des rubans avec un seul outil.",
+    "description": "Un éplucheur à lame rotative avec deux têtes supplémentaires pour faire des juliennes de carottes ou des rubans de courgette.",
+    "pros": [
+      "Très petit prix",
+      "Trois usages",
+      "Lames inox"
+    ],
+    "cons": [
+      "Les têtes se perdent facilement"
+    ]
+  },
+  {
+    "id": "spiraliseur-legumes",
+    "name": "Spiraliseur de légumes",
+    "category": "preparation",
+    "price": 19.99,
+    "emoji": "🥬",
+    "score": 8.2,
+    "search": "spiraliseur légumes",
+    "short": "Des spaghettis de courgette ou de carotte en un tour de main.",
+    "description": "Transformez vos légumes en spirales pour des plats légers et colorés. Plusieurs lames pour varier les épaisseurs.",
+    "pros": [
+      "Repas plus légers",
+      "Amusant pour les enfants",
+      "Plusieurs lames"
+    ],
+    "cons": [
+      "Encombrant à ranger"
+    ]
+  },
+  {
+    "id": "planche-decouper-bambou",
+    "name": "Planche à découper en bambou avec rigole",
+    "category": "preparation",
+    "price": 22.9,
+    "emoji": "🪵",
+    "score": 8.6,
+    "search": "planche à découper bambou rigole",
+    "short": "Solide, hygiénique et elle retient le jus.",
+    "description": "Le bambou est dur, naturellement résistant et doux pour les couteaux. La rigole récupère le jus des viandes et des fruits.",
+    "pros": [
+      "Durable",
+      "Préserve les couteaux",
+      "Rigole anti-débordement"
+    ],
+    "cons": [
+      "À huiler de temps en temps"
+    ]
+  },
+  {
+    "id": "friteuse-sans-huile",
+    "name": "Friteuse sans huile 5 litres",
+    "category": "cuisson",
+    "price": 79.99,
+    "emoji": "🍟",
+    "score": 9.4,
+    "search": "friteuse sans huile 5 litres",
+    "short": "Frites croustillantes avec une cuillère d'huile seulement.",
+    "description": "La friteuse à air chaud cuit frites, poulet, légumes et même gâteaux avec très peu de matière grasse. Un des appareils les plus populaires de ces dernières années.",
+    "pros": [
+      "Beaucoup moins gras",
+      "Cuisson rapide",
+      "Facile à nettoyer"
+    ],
+    "cons": [
+      "Prend de la place sur le plan de travail"
+    ]
+  },
+  {
+    "id": "thermometre-cuisson",
+    "name": "Thermomètre de cuisson numérique",
+    "category": "cuisson",
+    "price": 12.99,
+    "emoji": "🌡️",
+    "score": 8.9,
+    "search": "thermomètre cuisson numérique sonde",
+    "short": "Une viande cuite parfaitement à cœur, à chaque fois.",
+    "description": "La sonde affiche la température en quelques secondes. Fini la viande trop cuite ou pas assez : on sait exactement où on en est.",
+    "pros": [
+      "Lecture rapide",
+      "Petit prix",
+      "Utile aussi pour la pâtisserie"
+    ],
+    "cons": [
+      "Fonctionne sur pile"
+    ]
+  },
+  {
+    "id": "cuiseur-oeufs",
+    "name": "Cuiseur à œufs électrique",
+    "category": "cuisson",
+    "price": 21.99,
+    "emoji": "🥚",
+    "score": 8.1,
+    "search": "cuiseur oeufs électrique",
+    "short": "Œufs coque, mollets ou durs, sans surveiller la casserole.",
+    "description": "On ajoute l'eau selon la cuisson voulue, on pose les œufs, et l'appareil s'arrête tout seul quand c'est prêt.",
+    "pros": [
+      "Résultat toujours identique",
+      "Arrêt automatique",
+      "Jusqu'à 7 œufs"
+    ],
+    "cons": [
+      "Appareil à usage unique"
+    ]
+  },
+  {
+    "id": "poele-antiadhesive",
+    "name": "Poêle antiadhésive 28 cm tous feux",
+    "category": "cuisson",
+    "price": 34.9,
+    "emoji": "🍳",
+    "score": 8.8,
+    "search": "poêle antiadhésive 28 cm induction",
+    "short": "Rien n'attache, même avec très peu de matière grasse.",
+    "description": "Une bonne poêle antiadhésive compatible induction est la base de toute cuisine. Fond épais pour une chaleur bien répartie.",
+    "pros": [
+      "Compatible induction",
+      "Chauffe uniformément",
+      "Facile à laver"
+    ],
+    "cons": [
+      "Éviter les ustensiles en métal"
+    ]
+  },
+  {
+    "id": "cuiseur-vapeur",
+    "name": "Cuiseur vapeur 3 étages",
+    "category": "cuisson",
+    "price": 39.99,
+    "emoji": "🥦",
+    "score": 8.3,
+    "search": "cuiseur vapeur 3 étages",
+    "short": "Légumes, poisson et riz cuits en même temps, sans graisse.",
+    "description": "Trois paniers superposés pour cuire tout un repas sain d'un coup. Les légumes gardent leur couleur et leur goût.",
+    "pros": [
+      "Cuisine saine",
+      "Repas complet en une fois",
+      "Minuteur intégré"
+    ],
+    "cons": [
+      "Encombrant"
+    ]
+  },
+  {
+    "id": "boites-hermetiques-verre",
+    "name": "Lot de boîtes hermétiques en verre",
+    "category": "rangement",
+    "price": 32.99,
+    "emoji": "🫙",
+    "score": 9,
+    "search": "boîtes hermétiques verre lot",
+    "short": "Conserver, réchauffer et servir dans la même boîte.",
+    "description": "Des boîtes en verre avec couvercles à clips, utilisables au micro-ondes, au four et au congélateur. Idéales pour préparer ses repas à l'avance.",
+    "pros": [
+      "Ne garde pas les odeurs",
+      "Va au four",
+      "Étanche"
+    ],
+    "cons": [
+      "Plus lourd que le plastique"
+    ]
+  },
+  {
+    "id": "machine-sous-vide",
+    "name": "Machine sous vide alimentaire",
+    "category": "rangement",
+    "price": 45.99,
+    "emoji": "🥩",
+    "score": 8.5,
+    "search": "machine sous vide alimentaire",
+    "short": "Des aliments qui se conservent jusqu'à 5 fois plus longtemps.",
+    "description": "En retirant l'air, la mise sous vide ralentit fortement l'altération des aliments. Parfait pour la viande, le fromage ou les restes.",
+    "pros": [
+      "Moins de gaspillage",
+      "Économies sur les courses",
+      "Protège du givre au congélateur"
+    ],
+    "cons": [
+      "Il faut acheter des sacs spécifiques"
+    ]
+  },
+  {
+    "id": "distributeur-cereales",
+    "name": "Distributeur de céréales et de riz",
+    "category": "rangement",
+    "price": 27.5,
+    "emoji": "🍚",
+    "score": 7.9,
+    "search": "distributeur céréales riz",
+    "short": "Une portion parfaite d'un simple tour de bouton.",
+    "description": "Un distributeur transparent qui garde céréales, riz ou légumineuses à l'abri de l'air et sert la bonne quantité.",
+    "pros": [
+      "Joli sur le plan de travail",
+      "Garde le croquant",
+      "Dosage facile"
+    ],
+    "cons": [
+      "Démontage un peu long pour le nettoyer"
+    ]
+  },
+  {
+    "id": "etagere-placard",
+    "name": "Étagère extensible pour placard",
+    "category": "rangement",
+    "price": 18.99,
+    "emoji": "🗄️",
+    "score": 8,
+    "search": "étagère extensible placard cuisine",
+    "short": "Doublez l'espace dans vos placards en 30 secondes.",
+    "description": "Une étagère qui s'ajuste à la largeur du placard pour créer un deuxième niveau. Sans vis, sans outil.",
+    "pros": [
+      "Sans installation",
+      "Largeur réglable",
+      "Gain de place immédiat"
+    ],
+    "cons": [
+      "Charge limitée"
+    ]
+  },
+  {
+    "id": "pinces-sacs",
+    "name": "Pinces de fermeture pour sachets",
+    "category": "rangement",
+    "price": 7.99,
+    "emoji": "📎",
+    "score": 7.8,
+    "search": "pinces fermeture sachets alimentaires",
+    "short": "Chips, café et farine restent frais une fois ouverts.",
+    "description": "Un lot de pinces solides pour refermer les paquets entamés. Un petit objet que l'on finit par utiliser tous les jours.",
+    "pros": [
+      "Très petit prix",
+      "Couleurs variées",
+      "Solides"
+    ],
+    "cons": [
+      "Rien de révolutionnaire"
+    ]
+  },
+  {
+    "id": "balance-cuisine",
+    "name": "Balance de cuisine numérique",
+    "category": "patisserie",
+    "price": 13.99,
+    "emoji": "⚖️",
+    "score": 9.2,
+    "search": "balance cuisine numérique précise",
+    "short": "La précision au gramme près, indispensable en pâtisserie.",
+    "description": "En pâtisserie, la réussite tient aux bonnes quantités. Fonction tare pour peser plusieurs ingrédients dans le même bol.",
+    "pros": [
+      "Précise au gramme",
+      "Fonction tare",
+      "Fine et légère"
+    ],
+    "cons": [
+      "Fonctionne sur pile"
+    ]
+  },
+  {
+    "id": "moules-silicone",
+    "name": "Moules à muffins en silicone",
+    "category": "patisserie",
+    "price": 15.99,
+    "emoji": "🧁",
+    "score": 8.4,
+    "search": "moules muffins silicone",
+    "short": "Démoulage parfait, sans beurre ni papier.",
+    "description": "Le silicone se plie pour démouler muffins, cupcakes et flans sans les abîmer. Résiste au four et au congélateur.",
+    "pros": [
+      "Démoulage facile",
+      "Réutilisable à l'infini",
+      "Lave-vaisselle"
+    ],
+    "cons": [
+      "Poser sur une plaque pour l'enfourner"
+    ]
+  },
+  {
+    "id": "fouet-electrique",
+    "name": "Batteur électrique à main",
+    "category": "patisserie",
+    "price": 29.99,
+    "emoji": "🥣",
+    "score": 8.6,
+    "search": "batteur électrique main",
+    "short": "Blancs en neige et crème fouettée en deux minutes.",
+    "description": "Plusieurs vitesses, des fouets et des crochets pétrisseurs : l'outil de base pour monter des blancs, une crème ou une pâte à crêpes.",
+    "pros": [
+      "Plusieurs vitesses",
+      "Fouets et crochets inclus",
+      "Léger"
+    ],
+    "cons": [
+      "Un peu bruyant"
+    ]
+  },
+  {
+    "id": "tapis-cuisson",
+    "name": "Tapis de cuisson en silicone",
+    "category": "patisserie",
+    "price": 11.99,
+    "emoji": "🍪",
+    "score": 8.7,
+    "search": "tapis cuisson silicone",
+    "short": "Remplace le papier sulfurisé pour des centaines de fournées.",
+    "description": "Rien n'attache sur ce tapis réutilisable : cookies, macarons ou légumes rôtis. Économique et écologique.",
+    "pros": [
+      "Réutilisable",
+      "Antiadhésif",
+      "Économise le papier cuisson"
+    ],
+    "cons": [
+      "Ne pas couper dessus"
+    ]
+  },
+  {
+    "id": "poche-douilles",
+    "name": "Poche à douille et 12 douilles",
+    "category": "patisserie",
+    "price": 9.99,
+    "emoji": "🎂",
+    "score": 8,
+    "search": "poche à douille kit douilles",
+    "short": "Des décorations de gâteaux dignes d'une pâtisserie.",
+    "description": "Un kit complet pour décorer gâteaux, cupcakes et desserts. Plusieurs formes de douilles pour varier les motifs.",
+    "pros": [
+      "Kit complet",
+      "Petit prix",
+      "Idéal pour débuter"
+    ],
+    "cons": [
+      "Demande un peu d'entraînement"
+    ]
+  },
+  {
+    "id": "mousseur-lait",
+    "name": "Mousseur à lait électrique",
+    "category": "cafe-boissons",
+    "price": 15.99,
+    "emoji": "🥛",
+    "score": 8.8,
+    "search": "mousseur à lait électrique",
+    "short": "Un cappuccino maison en 20 secondes.",
+    "description": "Un petit fouet à pile qui transforme le lait en mousse onctueuse. Le moyen le moins cher de se faire un latte maison.",
+    "pros": [
+      "Très bon rapport qualité-prix",
+      "Compact",
+      "Rapide"
+    ],
+    "cons": [
+      "Fonctionne sur pile"
+    ]
+  },
+  {
+    "id": "cafetiere-piston",
+    "name": "Cafetière à piston 1 litre",
+    "category": "cafe-boissons",
+    "price": 24.9,
+    "emoji": "☕",
+    "score": 8.5,
+    "search": "cafetière à piston 1 litre inox",
+    "short": "Un café riche et parfumé, sans capsule ni filtre.",
+    "description": "La cafetière à piston (dite « french press ») révèle tous les arômes du café moulu. Simple, sans électricité et sans déchets.",
+    "pros": [
+      "Sans capsule",
+      "Café très aromatique",
+      "Fonctionne aussi pour le thé"
+    ],
+    "cons": [
+      "Un peu de marc au fond de la tasse"
+    ]
+  },
+  {
+    "id": "moulin-cafe-electrique",
+    "name": "Moulin à café électrique",
+    "category": "cafe-boissons",
+    "price": 22.99,
+    "emoji": "🫘",
+    "score": 8.2,
+    "search": "moulin à café électrique",
+    "short": "Du café fraîchement moulu, beaucoup plus parfumé.",
+    "description": "Le café moulu juste avant l'infusion garde tous ses arômes. Fonctionne aussi pour les épices.",
+    "pros": [
+      "Café plus aromatique",
+      "Moud aussi les épices",
+      "Rapide"
+    ],
+    "cons": [
+      "Mouture pas parfaitement régulière"
+    ]
+  },
+  {
+    "id": "blender-portable",
+    "name": "Blender portable rechargeable",
+    "category": "cafe-boissons",
+    "price": 29.99,
+    "emoji": "🥤",
+    "score": 8.3,
+    "search": "blender portable rechargeable usb",
+    "short": "Smoothies et jus frais n'importe où, rechargeable en USB.",
+    "description": "Un mini-mixeur qui sert aussi de gourde. On mixe ses fruits le matin et on emporte son smoothie au travail.",
+    "pros": [
+      "Rechargeable USB",
+      "Transportable",
+      "Facile à rincer"
+    ],
+    "cons": [
+      "Petite contenance"
+    ]
+  },
+  {
+    "id": "bouilloire-temperature",
+    "name": "Bouilloire à température réglable",
+    "category": "cafe-boissons",
+    "price": 44.99,
+    "emoji": "🫖",
+    "score": 8.6,
+    "search": "bouilloire température réglable",
+    "short": "La bonne température pour chaque thé et pour le café.",
+    "description": "Le thé vert, le thé noir et le café ne s'infusent pas à la même température. Cette bouilloire permet de choisir et de maintenir la chaleur.",
+    "pros": [
+      "Plusieurs températures",
+      "Maintien au chaud",
+      "Chauffe vite"
+    ],
+    "cons": [
+      "Plus chère qu'une bouilloire classique"
+    ]
+  },
+  {
+    "id": "brosse-distributrice",
+    "name": "Brosse vaisselle à réservoir de savon",
+    "category": "nettoyage",
+    "price": 8.99,
+    "emoji": "🧽",
+    "score": 8.1,
+    "search": "brosse vaisselle distributeur savon",
+    "short": "Le liquide vaisselle intégré dans le manche.",
+    "description": "On remplit le manche de liquide vaisselle et on appuie pour doser. Moins de gaspillage et des mains plus propres.",
+    "pros": [
+      "Dosage facile",
+      "Têtes remplaçables",
+      "Petit prix"
+    ],
+    "cons": [
+      "Le manche peut goutter"
+    ]
+  },
+  {
+    "id": "egouttoir-pliable",
+    "name": "Égouttoir à vaisselle pliable sur évier",
+    "category": "nettoyage",
+    "price": 23.99,
+    "emoji": "🍽️",
+    "score": 8.5,
+    "search": "égouttoir vaisselle enroulable évier",
+    "short": "Un égouttoir qui s'enroule et disparaît après usage.",
+    "description": "Posé au-dessus de l'évier, il sert d'égouttoir, de support pour laver les légumes ou de dessous-de-plat. Il s'enroule pour se ranger.",
+    "pros": [
+      "Libère le plan de travail",
+      "Polyvalent",
+      "Se range dans un tiroir"
+    ],
+    "cons": [
+      "Dépend de la largeur de l'évier"
+    ]
+  },
+  {
+    "id": "nettoyeur-micro-ondes",
+    "name": "Nettoyeur de micro-ondes à vapeur",
+    "category": "nettoyage",
+    "price": 6.99,
+    "emoji": "😤",
+    "score": 7.9,
+    "search": "nettoyeur micro-ondes vapeur",
+    "short": "Un micro-ondes propre sans frotter, avec de l'eau et du vinaigre.",
+    "description": "On le remplit d'eau et de vinaigre, on lance le micro-ondes quelques minutes, et la vapeur décolle toutes les salissures.",
+    "pros": [
+      "Sans produit chimique",
+      "Très petit prix",
+      "Amusant à utiliser"
+    ],
+    "cons": [
+      "Usage unique"
+    ]
+  },
+  {
+    "id": "lavettes-microfibre",
+    "name": "Lot de lavettes microfibre",
+    "category": "nettoyage",
+    "price": 12.99,
+    "emoji": "🧻",
+    "score": 8.4,
+    "search": "lavettes microfibre cuisine lot",
+    "short": "Remplacent l'essuie-tout, lavables des centaines de fois.",
+    "description": "La microfibre capte la graisse et la poussière avec juste de l'eau. Un lot dure des mois et fait économiser beaucoup d'essuie-tout.",
+    "pros": [
+      "Économique",
+      "Écologique",
+      "Très absorbant"
+    ],
+    "cons": [
+      "Éviter l'adoucissant au lavage"
+    ]
+  },
+  {
+    "id": "poubelle-tri",
+    "name": "Poubelle de tri à double compartiment",
+    "category": "nettoyage",
+    "price": 49.99,
+    "emoji": "♻️",
+    "score": 8.2,
+    "search": "poubelle tri double compartiment cuisine",
+    "short": "Trier ses déchets sans encombrer la cuisine.",
+    "description": "Deux bacs dans une seule poubelle à pédale : un pour les ordures, un pour le recyclable. Couvercle à fermeture douce.",
+    "pros": [
+      "Tri facilité",
+      "Fermeture silencieuse",
+      "Bacs amovibles"
+    ],
+    "cons": [
+      "Plus encombrante qu'une poubelle simple"
+    ]
+  },
+  {
+    "id": "couteau-chef-inox",
+    "name": "Couteau de chef 20 cm en inox",
+    "category": "preparation",
+    "price": 29.99,
+    "emoji": "🔪",
+    "score": 8.9,
+    "search": "couteau de chef 20 cm inox",
+    "short": "Le couteau à tout faire, qui change vraiment la vie en cuisine.",
+    "description": "Un bon couteau de chef bien affûté permet d'émincer, de hacher et de trancher plus vite et plus proprement. C'est l'outil le plus utilisé en cuisine.",
+    "pros": [
+      "Lame polyvalente",
+      "Bonne prise en main",
+      "Gain de temps au quotidien"
+    ],
+    "cons": [
+      "À affûter régulièrement"
+    ]
+  },
+  {
+    "id": "rape-zestes-parmesan",
+    "name": "Râpe fine à zestes et parmesan",
+    "category": "preparation",
+    "price": 12.99,
+    "emoji": "🧀",
+    "score": 8.6,
+    "search": "râpe fine zeste parmesan",
+    "short": "Zestes d'agrumes, parmesan, gingembre et chocolat râpés finement.",
+    "description": "Une râpe longue et très fine pour les zestes de citron, le parmesan, l'ail ou la muscade. Le petit outil des chefs.",
+    "pros": [
+      "Râpe très fine",
+      "Facile à nettoyer",
+      "Multi-usage"
+    ],
+    "cons": [
+      "Lame très coupante"
+    ]
+  },
+  {
+    "id": "presse-ail-inox",
+    "name": "Presse-ail en inox",
+    "category": "preparation",
+    "price": 11.99,
+    "emoji": "🧄",
+    "score": 8,
+    "search": "presse ail inox",
+    "short": "De l'ail écrasé en une seconde, sans même l'éplucher.",
+    "description": "On place la gousse, on presse, et l'ail sort finement écrasé. Plus besoin de couper ni de garder l'odeur sur les doigts.",
+    "pros": [
+      "Pas besoin d'éplucher",
+      "Solide",
+      "Rapide"
+    ],
+    "cons": [
+      "À rincer tout de suite après usage"
+    ]
+  },
+  {
+    "id": "essoreuse-salade",
+    "name": "Essoreuse à salade",
+    "category": "preparation",
+    "price": 19.99,
+    "emoji": "🥗",
+    "score": 8.3,
+    "search": "essoreuse à salade",
+    "short": "Une salade bien sèche, croquante et mieux assaisonnée.",
+    "description": "Quelques tours de manivelle suffisent pour essorer la salade, les herbes ou les légumes lavés. La vinaigrette accroche bien mieux.",
+    "pros": [
+      "Salade plus croquante",
+      "Bol utilisable pour servir",
+      "Simple"
+    ],
+    "cons": [
+      "Prend un peu de place"
+    ]
+  },
+  {
+    "id": "ciseaux-cuisine",
+    "name": "Ciseaux de cuisine multifonctions",
+    "category": "preparation",
+    "price": 13.99,
+    "emoji": "✂️",
+    "score": 8.2,
+    "search": "ciseaux de cuisine multifonctions",
+    "short": "Herbes, volaille, pizza ou emballages : ils coupent tout.",
+    "description": "Des ciseaux robustes, démontables pour le nettoyage, qui remplacent souvent le couteau pour les herbes, la volaille ou les emballages.",
+    "pros": [
+      "Démontables",
+      "Très robustes",
+      "Multi-usage"
+    ],
+    "cons": [
+      "Pas pour les os épais"
+    ]
+  },
+  {
+    "id": "cocotte-fonte",
+    "name": "Cocotte en fonte émaillée 24 cm",
+    "category": "cuisson",
+    "price": 59.99,
+    "emoji": "🍲",
+    "score": 9,
+    "search": "cocotte fonte émaillée 24 cm",
+    "short": "Pour les plats mijotés, le pain maison et les cuissons longues.",
+    "description": "La fonte garde et répartit la chaleur parfaitement. Bœuf bourguignon, ragoûts, soupes ou pain : une cocotte dure toute une vie.",
+    "pros": [
+      "Dure des décennies",
+      "Tous feux et four",
+      "Cuisson très homogène"
+    ],
+    "cons": [
+      "Lourde"
+    ]
+  },
+  {
+    "id": "gaufrier-electrique",
+    "name": "Gaufrier électrique",
+    "category": "cuisson",
+    "price": 34.99,
+    "emoji": "🧇",
+    "score": 8.1,
+    "search": "gaufrier électrique",
+    "short": "Des gaufres croustillantes à la maison en quelques minutes.",
+    "description": "Plaques antiadhésives et voyant de cuisson : idéal pour le goûter, les brunchs et les soirées en famille.",
+    "pros": [
+      "Plaques antiadhésives",
+      "Rapide",
+      "Les enfants adorent"
+    ],
+    "cons": [
+      "Appareil à usage précis"
+    ]
+  },
+  {
+    "id": "cuiseur-riz",
+    "name": "Cuiseur à riz électrique",
+    "category": "cuisson",
+    "price": 34.99,
+    "emoji": "🍚",
+    "score": 8.4,
+    "search": "cuiseur à riz électrique",
+    "short": "Un riz parfait à chaque fois, sans surveiller la casserole.",
+    "description": "On verse le riz et l'eau, on appuie sur un bouton, et l'appareil s'arrête puis garde au chaud. Fonctionne aussi pour le quinoa.",
+    "pros": [
+      "Riz jamais collé",
+      "Maintien au chaud",
+      "Aucune surveillance"
+    ],
+    "cons": [
+      "Un appareil de plus sur le plan de travail"
+    ]
+  },
+  {
+    "id": "grille-pain",
+    "name": "Grille-pain 2 fentes",
+    "category": "cuisson",
+    "price": 29.99,
+    "emoji": "🍞",
+    "score": 8,
+    "search": "grille pain 2 fentes",
+    "short": "Des tartines dorées comme vous les aimez, chaque matin.",
+    "description": "Plusieurs niveaux de brunissage, fonction décongélation et ramasse-miettes amovible.",
+    "pros": [
+      "Plusieurs niveaux",
+      "Décongélation",
+      "Ramasse-miettes amovible"
+    ],
+    "cons": [
+      "Fentes parfois étroites pour le pain de campagne"
+    ]
+  },
+  {
+    "id": "appareil-croque",
+    "name": "Appareil à croque-monsieur",
+    "category": "cuisson",
+    "price": 27.99,
+    "emoji": "🥪",
+    "score": 7.9,
+    "search": "appareil croque monsieur",
+    "short": "Croque-monsieur et paninis dorés en 5 minutes.",
+    "description": "Les plaques antiadhésives scellent et dorent le pain. Un dîner rapide et gourmand pour toute la famille.",
+    "pros": [
+      "Très rapide",
+      "Plaques antiadhésives",
+      "Petit prix"
+    ],
+    "cons": [
+      "Plaques non amovibles sur certains modèles"
+    ]
+  },
+  {
+    "id": "spray-huile",
+    "name": "Pulvérisateur d'huile de cuisine",
+    "category": "cuisson",
+    "price": 9.99,
+    "emoji": "🫒",
+    "score": 8.3,
+    "search": "pulvérisateur huile cuisine",
+    "short": "Une fine brume d'huile : on en utilise jusqu'à deux fois moins.",
+    "description": "Idéal pour la friteuse sans huile, les salades et les poêlées : on dose l'huile précisément au lieu de la verser.",
+    "pros": [
+      "Moins d'huile utilisée",
+      "Parfait avec la friteuse sans huile",
+      "Rechargeable"
+    ],
+    "cons": [
+      "À nettoyer de temps en temps"
+    ]
+  },
+  {
+    "id": "pots-epices",
+    "name": "Lot de pots à épices avec étiquettes",
+    "category": "rangement",
+    "price": 21.99,
+    "emoji": "🧂",
+    "score": 8.3,
+    "search": "pots à épices verre étiquettes lot",
+    "short": "Des épices bien rangées, visibles et toujours fraîches.",
+    "description": "Des pots en verre identiques avec étiquettes : on trouve tout de suite la bonne épice, et le placard devient enfin lisible.",
+    "pros": [
+      "Joli et ordonné",
+      "Étanche",
+      "Étiquettes fournies"
+    ],
+    "cons": [
+      "Il faut transvaser les épices"
+    ]
+  },
+  {
+    "id": "sacs-silicone",
+    "name": "Sacs de congélation réutilisables en silicone",
+    "category": "rangement",
+    "price": 16.99,
+    "emoji": "🧊",
+    "score": 8.2,
+    "search": "sacs congélation silicone réutilisables",
+    "short": "Remplacent des centaines de sacs plastique jetables.",
+    "description": "Lavables et réutilisables, ils vont au congélateur, au micro-ondes et au lave-vaisselle. Économiques et écologiques.",
+    "pros": [
+      "Réutilisables",
+      "Étanches",
+      "Lave-vaisselle"
+    ],
+    "cons": [
+      "Plus chers à l'achat que des sacs jetables"
+    ]
+  },
+  {
+    "id": "range-couvercles",
+    "name": "Range-couvercles et poêles",
+    "category": "rangement",
+    "price": 19.99,
+    "emoji": "🗂️",
+    "score": 7.9,
+    "search": "range couvercles poêles organisateur",
+    "short": "Fini l'avalanche de couvercles en ouvrant le placard.",
+    "description": "Un support réglable pour ranger couvercles, poêles et plaques à la verticale. On attrape ce qu'on veut sans tout sortir.",
+    "pros": [
+      "Rangement vertical",
+      "Réglable",
+      "Gain de place"
+    ],
+    "cons": [
+      "À mesurer avant d'acheter"
+    ]
+  },
+  {
+    "id": "emballages-cire",
+    "name": "Emballages alimentaires à la cire d'abeille",
+    "category": "rangement",
+    "price": 14.99,
+    "emoji": "🐝",
+    "score": 8,
+    "search": "emballage cire abeille alimentaire",
+    "short": "L'alternative naturelle au film plastique.",
+    "description": "Chauffés par la main, ils épousent la forme des bols, du fromage ou des fruits coupés. Lavables à l'eau froide et réutilisables pendant des mois.",
+    "pros": [
+      "Zéro déchet",
+      "Réutilisables",
+      "Jolis motifs"
+    ],
+    "cons": [
+      "Pas pour la viande crue"
+    ]
+  },
+  {
+    "id": "derouleur-3-en-1",
+    "name": "Dérouleur 3 en 1 film, alu et essuie-tout",
+    "category": "rangement",
+    "price": 24.99,
+    "emoji": "📜",
+    "score": 7.8,
+    "search": "dérouleur 3 en 1 film aluminium essuie tout",
+    "short": "Film, papier alu et essuie-tout réunis au même endroit.",
+    "description": "Un dérouleur mural ou à poser, avec lame de coupe intégrée. Fini la boîte de film qui se coince.",
+    "pros": [
+      "Coupe nette",
+      "Tout au même endroit",
+      "Fixation au choix"
+    ],
+    "cons": [
+      "Encombrant sur un petit plan de travail"
+    ]
+  },
+  {
+    "id": "robot-patissier",
+    "name": "Robot pâtissier multifonction",
+    "category": "patisserie",
+    "price": 129.99,
+    "emoji": "🍰",
+    "score": 9.1,
+    "search": "robot pâtissier multifonction",
+    "short": "Il pétrit, fouette et mélange pendant que vous faites autre chose.",
+    "description": "Bol de grande capacité, fouet, crochet et batteur plat : brioches, pâtes à pizza, génoises et meringues deviennent faciles.",
+    "pros": [
+      "Pétrit les pâtes lourdes",
+      "Mains libres",
+      "Bol de grande capacité"
+    ],
+    "cons": [
+      "Investissement important"
+    ]
+  },
+  {
+    "id": "rouleau-patisserie",
+    "name": "Rouleau à pâtisserie réglable",
+    "category": "patisserie",
+    "price": 14.99,
+    "emoji": "🥖",
+    "score": 8,
+    "search": "rouleau pâtisserie réglable épaisseur",
+    "short": "Une pâte d'épaisseur parfaitement régulière.",
+    "description": "Des anneaux amovibles fixent l'épaisseur de la pâte : tartes, biscuits et pizzas cuisent de façon homogène.",
+    "pros": [
+      "Épaisseur réglable",
+      "Résultat régulier",
+      "Facile à nettoyer"
+    ],
+    "cons": [
+      "Un peu plus cher qu'un rouleau classique"
+    ]
+  },
+  {
+    "id": "spatules-silicone",
+    "name": "Spatules en silicone (lot de 4)",
+    "category": "patisserie",
+    "price": 10.99,
+    "emoji": "🥄",
+    "score": 8.5,
+    "search": "spatules silicone lot",
+    "short": "Raclez le bol jusqu'à la dernière goutte.",
+    "description": "Souples et résistantes à la chaleur, elles ne rayent pas les poêles et ne laissent rien dans le bol.",
+    "pros": [
+      "Résistent à la chaleur",
+      "Ne rayent pas",
+      "Lave-vaisselle"
+    ],
+    "cons": [
+      "Choisir une seule pièce, sans jointure"
+    ]
+  },
+  {
+    "id": "moule-tarte",
+    "name": "Moule à tarte à fond amovible",
+    "category": "patisserie",
+    "price": 12.99,
+    "emoji": "🥧",
+    "score": 8.3,
+    "search": "moule à tarte fond amovible",
+    "short": "Des tartes démoulées sans les casser.",
+    "description": "Le fond se détache pour sortir la tarte proprement. Indispensable pour les tartes aux fruits et les quiches.",
+    "pros": [
+      "Démoulage parfait",
+      "Antiadhésif",
+      "Bords cannelés"
+    ],
+    "cons": [
+      "Pas pour les préparations très liquides"
+    ]
+  },
+  {
+    "id": "cercles-patisserie",
+    "name": "Cercles à pâtisserie en inox",
+    "category": "patisserie",
+    "price": 13.99,
+    "emoji": "⭕",
+    "score": 7.9,
+    "search": "cercles pâtisserie inox",
+    "short": "Des desserts et des entrées dressés comme au restaurant.",
+    "description": "Pour monter des entremets, des tartelettes ou dresser un tartare. Une présentation de chef pour un petit prix.",
+    "pros": [
+      "Présentation pro",
+      "Inox durable",
+      "Plusieurs tailles"
+    ],
+    "cons": [
+      "Demande un peu de pratique"
+    ]
+  },
+  {
+    "id": "extracteur-jus",
+    "name": "Extracteur de jus vertical",
+    "category": "cafe-boissons",
+    "price": 89.99,
+    "emoji": "🍊",
+    "score": 8.7,
+    "search": "extracteur de jus vertical",
+    "short": "Des jus frais pleins de vitamines, fruits et légumes compris.",
+    "description": "Le pressage lent garde mieux le goût et les nutriments qu'une centrifugeuse. Oranges, carottes, pommes ou épinards.",
+    "pros": [
+      "Jus de qualité",
+      "Peu bruyant",
+      "Accepte les légumes verts"
+    ],
+    "cons": [
+      "Nettoyage un peu long"
+    ]
+  },
+  {
+    "id": "theiere-infuseur",
+    "name": "Théière en verre avec infuseur",
+    "category": "cafe-boissons",
+    "price": 22.99,
+    "emoji": "🍵",
+    "score": 8.2,
+    "search": "théière verre infuseur",
+    "short": "Voir son thé infuser, et le retirer au bon moment.",
+    "description": "Le verre résiste à la chaleur et l'infuseur inox se retire pour éviter l'amertume. Parfait pour les thés en vrac et les tisanes.",
+    "pros": [
+      "Joli à servir",
+      "Infuseur amovible",
+      "Verre résistant"
+    ],
+    "cons": [
+      "Fragile en cas de choc"
+    ]
+  },
+  {
+    "id": "carafe-filtrante",
+    "name": "Carafe filtrante 2,4 L",
+    "category": "cafe-boissons",
+    "price": 24.99,
+    "emoji": "💧",
+    "score": 8.1,
+    "search": "carafe filtrante 2.4 litres",
+    "short": "Une eau du robinet au meilleur goût, sans bouteilles plastique.",
+    "description": "Le filtre réduit le goût de chlore et le calcaire. Le café et le thé sont meilleurs, et la bouilloire s'entartre moins.",
+    "pros": [
+      "Moins de bouteilles plastique",
+      "Meilleur goût",
+      "Moins de calcaire"
+    ],
+    "cons": [
+      "Filtres à changer régulièrement"
+    ]
+  },
+  {
+    "id": "machine-eau-petillante",
+    "name": "Machine à eau pétillante",
+    "category": "cafe-boissons",
+    "price": 79.99,
+    "emoji": "🫧",
+    "score": 8.3,
+    "search": "machine eau pétillante",
+    "short": "De l'eau gazeuse maison, sans porter de packs.",
+    "description": "On gazéifie l'eau du robinet en quelques pressions. Économique sur la durée et fini les packs de bouteilles.",
+    "pros": [
+      "Économique à l'usage",
+      "Moins de déchets",
+      "Intensité réglable"
+    ],
+    "cons": [
+      "Recharges de gaz à prévoir"
+    ]
+  },
+  {
+    "id": "bouteille-isotherme",
+    "name": "Bouteille isotherme inox 750 ml",
+    "category": "cafe-boissons",
+    "price": 19.99,
+    "emoji": "🧉",
+    "score": 8.4,
+    "search": "bouteille isotherme inox 750 ml",
+    "short": "Froid 24 heures, chaud 12 heures.",
+    "description": "Une double paroi en inox garde les boissons à température toute la journée. Étanche, elle se glisse dans le sac.",
+    "pros": [
+      "Garde la température longtemps",
+      "Étanche",
+      "Sans goût"
+    ],
+    "cons": [
+      "Ne passe pas toujours au lave-vaisselle"
+    ]
+  },
+  {
+    "id": "eponges-lavables",
+    "name": "Éponges lavables réutilisables",
+    "category": "nettoyage",
+    "price": 9.99,
+    "emoji": "🧽",
+    "score": 7.9,
+    "search": "éponges lavables réutilisables",
+    "short": "Elles passent à la machine et durent des mois.",
+    "description": "Des éponges qui se lavent en machine au lieu d'être jetées chaque semaine. Plus hygiéniques et plus écologiques.",
+    "pros": [
+      "Lavables en machine",
+      "Durables",
+      "Économiques"
+    ],
+    "cons": [
+      "Un peu moins abrasives"
+    ]
+  },
+  {
+    "id": "tapis-evier",
+    "name": "Tapis d'évier en silicone",
+    "category": "nettoyage",
+    "price": 9.99,
+    "emoji": "🚰",
+    "score": 7.8,
+    "search": "tapis évier silicone",
+    "short": "Protège l'évier et la vaisselle fragile.",
+    "description": "Posé au fond de l'évier, il évite les rayures et les verres cassés, et sert aussi de dessous-de-plat.",
+    "pros": [
+      "Protège l'évier",
+      "Antidérapant",
+      "Polyvalent"
+    ],
+    "cons": [
+      "À rincer régulièrement"
+    ]
+  },
+  {
+    "id": "goupillon-bouteilles",
+    "name": "Goupillon pour bouteilles et gourdes",
+    "category": "nettoyage",
+    "price": 7.99,
+    "emoji": "🍼",
+    "score": 7.7,
+    "search": "goupillon bouteille gourde",
+    "short": "Nettoie le fond des bouteilles, gourdes et carafes.",
+    "description": "Une brosse longue et souple qui atteint le fond des contenants étroits. Indispensable avec une gourde ou une carafe.",
+    "pros": [
+      "Atteint le fond",
+      "Petit prix",
+      "Souple"
+    ],
+    "cons": [
+      "Usage limité"
+    ]
+  },
+  {
+    "id": "seau-compost",
+    "name": "Seau à compost de cuisine avec filtre",
+    "category": "nettoyage",
+    "price": 24.99,
+    "emoji": "🌱",
+    "score": 8.2,
+    "search": "seau compost cuisine filtre charbon",
+    "short": "Trier ses épluchures sans mauvaises odeurs.",
+    "description": "Un petit seau avec filtre à charbon qui bloque les odeurs. Pratique pour le compost ou la collecte des déchets alimentaires.",
+    "pros": [
+      "Sans odeurs",
+      "Facile à vider",
+      "Compact"
+    ],
+    "cons": [
+      "Filtre à changer de temps en temps"
+    ]
+  },
+  {
+    "id": "gants-vaisselle",
+    "name": "Gants de vaisselle réutilisables",
+    "category": "nettoyage",
+    "price": 8.99,
+    "emoji": "🧤",
+    "score": 7.6,
+    "search": "gants vaisselle réutilisables",
+    "short": "Des mains protégées de l'eau chaude et des produits.",
+    "description": "Des gants épais et antidérapants pour la vaisselle et le ménage. Les mains restent douces.",
+    "pros": [
+      "Protègent les mains",
+      "Antidérapants",
+      "Durables"
+    ],
+    "cons": [
+      "Choisir la bonne taille"
+    ]
+  }
 ]
