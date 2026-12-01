@@ -1,0 +1,42 @@
+[
+  {
+    "date": "2026-11-28T19:12:42.477Z",
+    "durationSec": 35,
+    "simulation": true,
+    "site": true,
+    "video": "produit-balance-cuisine",
+    "published": [],
+    "errors": [],
+    "ok": true
+  },
+  {
+    "date": "2026-11-28T19:13:34.339Z",
+    "durationSec": 46,
+    "simulation": false,
+    "site": true,
+    "video": "produit-mandoline-reglable",
+    "published": [],
+    "errors": [],
+    "ok": true
+  },
+  {
+    "date": "2026-11-29T17:30:02.218Z",
+    "durationSec": 71,
+    "simulation": false,
+    "site": true,
+    "video": "guide-top-5-gadgets-moins-de-15-euros",
+    "published": [],
+    "errors": [],
+    "ok": true
+  },
+  {
+    "date": "2026-11-29T19:42:13.074Z",
+    "durationSec": 35,
+    "simulation": true,
+    "site": true,
+    "video": "produit-boites-hermetiques-verre",
+    "published": [],
+    "errors": [],
+    "ok": true
+  }
+]

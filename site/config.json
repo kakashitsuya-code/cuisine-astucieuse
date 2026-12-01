@@ -1,0 +1,27 @@
+{
+  "siteName": "Cuisine Astucieuse",
+  "tagline": "Les gadgets de cuisine qui changent vraiment le quotidien",
+  "siteUrl": "https://exemple.com",
+  "amazonDomain": "www.amazon.fr",
+  "affiliateTag": "VOTRE-TAG-21",
+  "demo": true,
+  "contactEmail": "contact@exemple.com",
+  "ownerName": "À compléter",
+  "ownerCountry": "Côte d'Ivoire",
+  "host": {
+    "name": "À compléter (ex. Vercel Inc.)",
+    "address": "Adresse de l'hébergeur à compléter",
+    "contact": "Contact de l'hébergeur à compléter"
+  },
+  "publish": {
+    "perRun": 1,
+    "graphVersion": "v23.0",
+    "youtube": {
+      "enabled": false,
+      "privacy": "public"
+    },
+    "facebook": {
+      "enabled": false
+    }
+  }
+}

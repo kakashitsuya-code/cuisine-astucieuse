@@ -1,0 +1,19 @@
+{
+  "name": "cuisine-astucieuse",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "video": "node video/make-video.js",
+    "publish": "node publish/publish.js",
+    "daily": "node daily.js",
+    "connecter-youtube": "node publish/youtube.js --connecter",
+    "connecter-facebook": "node publish/facebook.js --connecter",
+    "installer-tache": "powershell -NoProfile -ExecutionPolicy Bypass -File tache/installer.ps1",
+    "retirer-tache": "powershell -NoProfile -ExecutionPolicy Bypass -File tache/retirer.ps1",
+    "connecter-telegram": "node report/report.js --connecter-telegram"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.3.0",
+    "puppeteer-core": "^25.19.0"
+  }
+}

@@ -1,0 +1,12 @@
+# Dépendances et fichiers générés
+node_modules/
+site/dist/
+site/video/out/
+site/rapport.html
+site/logs/*.log
+
+# Accès secrets : ne jamais publier
+site/secrets/
+
+# Réglages locaux
+.claude/

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "top-5-gadgets-moins-de-15-euros",
+    "emoji": "💸",
+    "title": "Top 5 des gadgets de cuisine à moins de 15 €",
+    "short": "Les petits objets pas chers qu'on utilise vraiment tous les jours.",
+    "intro": "Pas besoin de dépenser une fortune pour se faciliter la vie en cuisine. Voici cinq gadgets à petit prix qui rendent service au quotidien et qu'on ne regrette jamais d'avoir achetés.",
+    "criteria": ["Prix indicatif inférieur à 15 €", "Utilisé au moins plusieurs fois par semaine", "Facile à nettoyer et à ranger"],
+    "items": [
+      { "product": "balance-cuisine", "badge": "Le plus utile", "why": "Indispensable dès qu'on suit une recette. La fonction tare permet de tout peser dans le même bol, et elle se range dans un tiroir." },
+      { "product": "thermometre-cuisson", "badge": "Le plus malin", "why": "Il supprime le stress de la cuisson : viande, poisson, caramel ou pain, on sait exactement quand c'est prêt." },
+      { "product": "hachoir-manuel-tirette", "badge": "Fini les larmes", "why": "Quelques coups de tirette et l'oignon est haché, sans pleurer et sans brancher d'appareil." },
+      { "product": "tapis-cuisson", "badge": "Le plus économique", "why": "Il remplace des centaines de feuilles de papier cuisson. Il se rentabilise en quelques semaines." },
+      { "product": "eplucheur-julienne", "badge": "Le moins cher", "why": "Trois outils en un pour moins de 10 € : éplucheur, julienne et rubans de légumes." }
+    ],
+    "conclusion": "Si vous ne deviez en prendre qu'un, choisissez la balance : c'est celui qui change le plus vos résultats en cuisine. Le thermomètre arrive juste derrière pour tous ceux qui cuisinent la viande."
+  },
+  {
+    "id": "top-5-pour-cuisiner-sain",
+    "emoji": "🥗",
+    "title": "Top 5 des ustensiles pour cuisiner plus sain",
+    "short": "Moins de gras, plus de légumes, sans y passer des heures.",
+    "intro": "Manger plus sain passe d'abord par les bons outils. Ces cinq ustensiles aident à réduire les matières grasses et à mettre plus de légumes dans l'assiette, sans effort.",
+    "criteria": ["Réduit l'huile ou le gras dans la cuisson", "Aide à cuisiner plus de légumes", "Simple à utiliser au quotidien"],
+    "items": [
+      { "product": "friteuse-sans-huile", "badge": "Notre n°1", "why": "Des frites, du poulet ou des légumes croustillants avec une cuillère d'huile au lieu d'un bain de friture. L'appareil qui change le plus les habitudes." },
+      { "product": "cuiseur-vapeur", "badge": "Le plus sain", "why": "La cuisson vapeur garde les vitamines et la couleur des légumes. On prépare tout le repas d'un coup." },
+      { "product": "spiraliseur-legumes", "badge": "Le plus fun", "why": "Les spaghettis de courgette font manger des légumes même à ceux qui n'aiment pas ça, enfants compris." },
+      { "product": "poele-antiadhesive", "badge": "La base", "why": "Une bonne poêle antiadhésive permet de cuire avec presque aucune matière grasse." },
+      { "product": "blender-portable", "badge": "Pour les pressés", "why": "Un smoothie de fruits frais préparé en 30 secondes et emporté au travail." }
+    ],
+    "conclusion": "La friteuse sans huile est l'achat qui a le plus d'impact. Pour un budget serré, la poêle antiadhésive et le spiraliseur sont déjà un excellent début."
+  },
+  {
+    "id": "top-5-rangement-petite-cuisine",
+    "emoji": "📦",
+    "title": "Top 5 des astuces rangement pour petite cuisine",
+    "short": "Gagner de la place quand chaque centimètre compte.",
+    "intro": "Une petite cuisine bien rangée est une cuisine où l'on a envie de cuisiner. Ces cinq accessoires libèrent de la place et gardent les aliments frais plus longtemps.",
+    "criteria": ["Libère de l'espace", "S'installe sans outil", "Aide à conserver les aliments"],
+    "items": [
+      { "product": "etagere-placard", "badge": "Gain de place n°1", "why": "Elle double la surface utile d'un placard en 30 secondes, sans vis ni perceuse." },
+      { "product": "egouttoir-pliable", "badge": "Le plus astucieux", "why": "Posé sur l'évier, il libère tout le plan de travail, puis s'enroule et se range dans un tiroir." },
+      { "product": "boites-hermetiques-verre", "badge": "Le plus polyvalent", "why": "Elles s'empilent, vont du congélateur au four, et permettent de préparer ses repas de la semaine." },
+      { "product": "distributeur-cereales", "badge": "Le plus pratique", "why": "Céréales, riz et légumineuses rangés à la verticale, au sec, et toujours à portée de main." },
+      { "product": "pinces-sacs", "badge": "Le petit plus", "why": "Pour quelques euros, plus aucun paquet ouvert qui traîne et rassit." }
+    ],
+    "conclusion": "Commencez par l'étagère de placard et l'égouttoir enroulable : ce sont eux qui libèrent le plus d'espace, pour un petit budget."
+  },
+  {
+    "id": "top-5-cafe-maison",
+    "emoji": "☕",
+    "title": "Top 5 pour un café de barista à la maison",
+    "short": "Le matériel pour un vrai bon café, sans machine à 500 €.",
+    "intro": "Un café de qualité à la maison ne demande pas forcément une machine hors de prix. Avec ces cinq accessoires, on prépare des cafés et des lattes dignes d'un coffee shop.",
+    "criteria": ["Améliore vraiment le goût", "Budget raisonnable", "Sans capsule"],
+    "items": [
+      { "product": "mousseur-lait", "badge": "Le meilleur rapport qualité-prix", "why": "Pour une quinzaine d'euros, il transforme n'importe quel café en cappuccino ou en latte." },
+      { "product": "cafetiere-piston", "badge": "Le plus aromatique", "why": "La méthode la plus simple pour un café riche et parfumé, sans capsule ni papier filtre." },
+      { "product": "moulin-cafe-electrique", "badge": "Le secret du goût", "why": "Le café moulu juste avant l'infusion est bien plus parfumé que le café déjà moulu." },
+      { "product": "bouilloire-temperature", "badge": "Pour les connaisseurs", "why": "La bonne température change tout, pour le café comme pour le thé." },
+      { "product": "balance-cuisine", "badge": "L'astuce des pros", "why": "Les baristas pèsent leur café : c'est le moyen d'obtenir le même bon café tous les jours." }
+    ],
+    "conclusion": "Le duo cafetière à piston + mousseur à lait suffit pour se faire plaisir chaque matin, pour moins de 45 € au total."
+  },
+  {
+    "id": "top-5-patisserie-debutant",
+    "emoji": "🎂",
+    "title": "Top 5 du matériel de pâtisserie pour débuter",
+    "short": "Le kit de base pour réussir ses premiers gâteaux.",
+    "intro": "On rate souvent ses premiers gâteaux à cause du matériel, pas de la recette. Voici les cinq indispensables pour débuter la pâtisserie sereinement.",
+    "criteria": ["Indispensable pour les recettes de base", "Facile à prendre en main", "Bon rapport qualité-prix"],
+    "items": [
+      { "product": "balance-cuisine", "badge": "Indispensable", "why": "En pâtisserie, les quantités doivent être précises. Sans balance, impossible de réussir à coup sûr." },
+      { "product": "fouet-electrique", "badge": "Le plus utile", "why": "Blancs en neige, crème fouettée, pâte à gâteau : il fait en deux minutes ce qui prend dix minutes à la main." },
+      { "product": "moules-silicone", "badge": "Zéro raté", "why": "Les muffins et cupcakes se démoulent tout seuls, même pour un débutant." },
+      { "product": "tapis-cuisson", "badge": "Le plus pratique", "why": "Cookies et biscuits n'attachent jamais, et on n'achète plus de papier cuisson." },
+      { "product": "poche-douilles", "badge": "Pour la déco", "why": "De quoi donner un air professionnel à ses gâteaux pour moins de 10 €." }
+    ],
+    "conclusion": "Balance et batteur électrique d'abord : avec ces deux-là, la plupart des recettes deviennent faciles. Le reste vient compléter selon vos envies."
+  }
+]

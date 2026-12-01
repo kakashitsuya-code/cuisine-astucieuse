@@ -1,0 +1,120 @@
+# Routine quotidienne, exécutée en ligne sur les serveurs de GitHub (le PC peut rester éteint) :
+#   1. met le site à jour   2. fabrique la vidéo du jour   3. la publie sur YouTube / Facebook
+#   4. envoie le rapport Telegram   5. met le site en ligne (GitHub Pages)
+name: Routine quotidienne
+
+on:
+  schedule:
+    - cron: "30 17 * * *" # 17h30 heure d'Abidjan (= UTC), 18h30 à Paris
+  workflow_dispatch: # bouton « Run workflow » pour lancer à la main
+    inputs:
+      simulation:
+        description: "Simulation (ne rien publier sur YouTube / Facebook)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write # enregistrer l'avancement (vidéos déjà faites / publiées)
+  pages: write
+  id-token: write
+
+concurrency:
+  group: routine
+  cancel-in-progress: false
+
+env:
+  PIPER_DIR: /home/runner/piper
+  PIPER_BIN: /home/runner/piper/piper
+  PIPER_MODEL: /home/runner/piper/fr_FR-siwis-medium.onnx
+
+jobs:
+  routine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Installer les dépendances
+        run: npm ci
+
+      - name: Installer les polices (texte et émojis)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core fonts-noto-color-emoji
+
+      - name: Récupérer la voix française (cache)
+        id: piper-cache
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/piper
+          key: piper-2023.11.14-2-fr_FR-siwis-medium
+
+      - name: Télécharger la voix française (Piper)
+        if: steps.piper-cache.outputs.cache-hit != 'true'
+        run: |
+          curl -sSL https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_linux_x86_64.tar.gz | tar xz -C /home/runner
+          base=https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium
+          curl -sSL -o "$PIPER_DIR/fr_FR-siwis-medium.onnx" "$base/fr_FR-siwis-medium.onnx"
+          curl -sSL -o "$PIPER_DIR/fr_FR-siwis-medium.onnx.json" "$base/fr_FR-siwis-medium.onnx.json"
+
+      - name: Lancer la routine
+        id: run
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ inputs.simulation }}" = "true" ]; then node daily.js --simulation; else node daily.js; fi \
+            || echo "failed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Garder la vidéo du jour (téléchargeable 14 jours)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-du-jour
+          path: |
+            site/video/out/*.mp4
+            site/logs/*.log
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Enregistrer l'avancement
+        if: always()
+        run: |
+          git config user.name "robot-cuisine-astucieuse"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f video/state.json publish/published.json logs/runs.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Routine du $(date +%F)" && git push)
+
+      - name: Préparer le site pour la mise en ligne
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/dist
+
+      - name: Signaler une erreur
+        if: steps.run.outputs.failed == 'true'
+        run: |
+          echo "La routine a rencontré une erreur : voir le journal ci-dessus."
+          exit 1
+
+  mise-en-ligne:
+    needs: routine
+    if: always() && needs.routine.result != 'cancelled'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
