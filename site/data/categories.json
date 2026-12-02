@@ -1,7 +1,7 @@
 [
   { "id": "preparation", "name": "Préparation", "emoji": "🔪", "description": "Couper, éplucher, râper et mélanger plus vite, sans effort." },
   { "id": "cuisson", "name": "Cuisson", "emoji": "🍳", "description": "Des appareils et accessoires pour cuire mieux, plus vite et plus sain." },
-  { "id": "rangement", "name": "Rangement", "emoji": "🫙", "description": "Gagner de la place et garder les aliments frais plus longtemps." },
+  { "id": "rangement", "name": "Rangement", "emoji": "📦", "description": "Gagner de la place et garder les aliments frais plus longtemps." },
   { "id": "patisserie", "name": "Pâtisserie", "emoji": "🧁", "description": "Les outils qui rendent la pâtisserie simple et réussie à chaque fois." },
   { "id": "cafe-boissons", "name": "Café & boissons", "emoji": "☕", "description": "Pour un café, un thé ou un jus maison digne d'un barista." },
   { "id": "nettoyage", "name": "Nettoyage", "emoji": "🧽", "description": "Garder une cuisine propre en deux fois moins de temps." }

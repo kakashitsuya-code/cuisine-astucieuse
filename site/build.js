@@ -86,25 +86,45 @@ ${head}
 </head>
 <body>
 ${demo}
+<div class="topbar"><div class="wrap">🇫🇷 Livraison en France par Amazon.fr · Prix TTC en euros · Sélection indépendante</div></div>
 <header class="top">
   <div class="wrap top-inner">
-    <a class="logo" href="${base}index.html">🍴 ${esc(config.siteName)}</a>
-    <nav>
-      <a href="${base}index.html#guides">Guides d'achat</a>
-      <a href="${base}index.html#categories">Catégories</a>
-      <a href="${base}a-propos.html">Qui sommes-nous ?</a>
-    </nav>
+    <a class="logo" href="${base}index.html"><span class="logo-mark">🍴</span><span>${esc(config.siteName)}</span></a>
+    <form class="search" action="${base}recherche.html" method="get" role="search">
+      <input type="search" name="q" placeholder="Rechercher un produit, un ustensile…" aria-label="Rechercher un produit" autocomplete="off">
+      <button type="submit" aria-label="Lancer la recherche">🔍</button>
+    </form>
+    <a class="top-link" href="${base}guides/top-5-cadeaux-cuisine-noel.html"><span>🎁</span><small>Idées cadeaux</small></a>
+    <a class="top-link" href="${base}index.html#guides"><span>📖</span><small>Guides</small></a>
   </div>
+  <nav class="rayons" aria-label="Rayons">
+    <div class="wrap rayons-inner">
+      ${categories.map((c) => `<a href="${base}categories/${c.id}.html">${c.emoji} ${esc(c.name)}</a>`).join("")}
+      <a class="hot" href="${base}index.html#petits-prix">💸 Petits prix</a>
+    </div>
+  </nav>
 </header>
 <p class="disclosure wrap">Publicité : ce site contient des liens affiliés. En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises, sans aucun surcoût pour vous.</p>
 <main class="wrap">
 ${body}
 </main>
+<section class="reassurance">
+  <div class="wrap reassurance-grid">
+    <div><span>🚚</span><strong>Livraison en France</strong><small>Expédiée par Amazon.fr</small></div>
+    <div><span>↩️</span><strong>Retours faciles</strong><small>Gérés par le vendeur</small></div>
+    <div><span>🧑‍🍳</span><strong>Sélection indépendante</strong><small>Aucune marque ne paie pour figurer ici</small></div>
+    <div><span>🔒</span><strong>Paiement sécurisé</strong><small>Directement sur Amazon.fr</small></div>
+  </div>
+</section>
 <footer class="foot">
   <div class="wrap foot-grid">
     <div>
       <p><strong>${esc(config.siteName)}</strong></p>
       <p class="small">${esc(config.tagline)}. Des guides d'achat indépendants pour équiper votre cuisine sans vous ruiner.</p>
+    </div>
+    <div>
+      <p><strong>Nos rayons</strong></p>
+      <p class="small">${categories.map((c) => `<a href="${base}categories/${c.id}.html">${esc(c.name)}</a>`).join("<br>")}</p>
     </div>
     <div>
       <p><strong>Informations</strong></p>
@@ -117,23 +137,51 @@ ${body}
   </div>
   <p class="wrap small copyright">© ${today.getFullYear()} ${esc(config.siteName)} · Amazon et le logo Amazon sont des marques d'Amazon.com, Inc. ou de ses filiales.</p>
 </footer>
+<script src="${base}site.js" defer></script>
 </body>
 </html>`;
 }
 
+// Prix façon grande distribution : gros euros, petits centimes.
+function priceHtml(n, big = false) {
+  const [e, c] = n.toFixed(2).split(".");
+  return `<span class="pr${big ? " pr-big" : ""}"><span class="pr-e">${e}</span><span class="pr-c">,${c}${NBSP}€</span></span>`;
+}
+
+// Badges honnêtes : basés sur la note de la rédaction et le prix, jamais de fausse promotion.
+function badges(p) {
+  const b = [];
+  if (p.score >= 9) b.push(`<span class="tag tag-top">⭐ Top rédaction</span>`);
+  if (p.price < 15) b.push(`<span class="tag tag-low">Petit prix</span>`);
+  return b.length ? `<div class="tags">${b.join("")}</div>` : "";
+}
+
 function productCard(p, base) {
-  return `<article class="card">
+  const c = catById[p.category];
+  return `<article class="card" data-price="${p.price}" data-score="${p.score}" data-name="${esc(p.name.toLowerCase())}" data-cat="${p.category}">
+  ${badges(p)}
   <a class="card-link" href="${base}produits/${p.id}.html">
     <div class="thumb">${p.emoji}</div>
+    <span class="card-cat">${esc(c.name)}</span>
     <h3>${esc(p.name)}</h3>
   </a>
-  <p>${esc(p.short)}</p>
-  <div class="card-foot">
-    <span class="price">env. ${euro(p.price)}</span>
-    <span class="score" title="Note de la rédaction">${p.score.toFixed(1).replace(".", ",")}/10</span>
-  </div>
-  ${buyButton(p, "Voir le prix")}
+  <p class="card-short">${esc(p.short)}</p>
+  <div class="card-rating" title="Note de la rédaction">${"★".repeat(Math.round(p.score / 2))}${"☆".repeat(5 - Math.round(p.score / 2))} <span>${p.score.toFixed(1).replace(".", ",")}/10</span></div>
+  <div class="card-price">${priceHtml(p.price)}<small>prix indicatif</small></div>
+  <a class="btn btn-card" href="${esc(affiliateLink(p))}" target="_blank" rel="sponsored nofollow noopener">Voir l'offre</a>
 </article>`;
+}
+
+// Rangée horizontale de produits, comme dans les grands sites marchands.
+function productRow(id, title, list, base, moreHref) {
+  return `<section class="row-section" id="${id}">
+  <div class="row-head"><h2>${title}</h2>${moreHref ? `<a href="${moreHref}">Voir tout →</a>` : ""}</div>
+  <div class="row-scroller">
+    <button class="row-arrow row-prev" type="button" aria-label="Précédent">‹</button>
+    <div class="row">${list.map((p) => productCard(p, base)).join("")}</div>
+    <button class="row-arrow row-next" type="button" aria-label="Suivant">›</button>
+  </div>
+</section>`;
 }
 
 function guideCard(g, base) {
@@ -162,9 +210,16 @@ function write(rel, html) {
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out, { recursive: true });
 fs.copyFileSync(path.join(root, "style.css"), path.join(out, "style.css"));
+fs.copyFileSync(path.join(root, "site.js"), path.join(out, "site.js"));
 
 // Accueil
-const top = [...products].sort((a, b) => b.score - a.score).slice(0, 8);
+// Accueil
+const byScore = [...products].sort((a, b) => b.score - a.score);
+const noel = guides.find((g) => g.id === "top-5-cadeaux-cuisine-noel");
+const gainTemps = guides.find((g) => g.id === "top-5-appareils-gain-de-temps");
+const moins15 = guides.find((g) => g.id === "top-5-gadgets-moins-de-15-euros");
+const tile = (g, cls, cta) =>
+  g ? `<a class="banner ${cls}" href="guides/${g.id}.html"><span class="banner-emoji">${g.emoji}</span><span class="banner-text"><strong>${esc(g.title)}</strong><small>${esc(g.short)}</small><span class="banner-cta">${cta} →</span></span></a>` : "";
 write(
   "index.html",
   layout({
@@ -173,34 +228,57 @@ write(
     page: "index.html",
     head: jsonLd({ "@context": "https://schema.org", "@type": "WebSite", name: config.siteName, url: siteUrl, inLanguage: "fr-FR" }),
     body: `
-<section class="hero">
-  <h1>${esc(config.tagline)}</h1>
-  <p>Nous sélectionnons les ustensiles et gadgets de cuisine qui font vraiment gagner du temps, de la place et de l'argent. Des guides clairs, des avis honnêtes, des petits prix, livrés partout en France.</p>
-  <a class="btn btn-big" href="#guides">Voir nos guides d'achat</a>
+<h1 class="sr-only">${esc(config.siteName)} : ${esc(config.tagline)}</h1>
+<section class="banners">
+  ${tile(noel, "banner-main", "Découvrir les idées cadeaux")}
+  <div class="banners-side">
+    ${tile(gainTemps, "banner-green", "Voir le top")}
+    ${tile(moins15, "banner-dark", "Voir les petits prix")}
+  </div>
 </section>
-${trustStrip}
+
+<section class="rayon-bubbles" id="categories" aria-label="Nos rayons">
+  ${categories.map((c) => `<a href="categories/${c.id}.html"><span>${c.emoji}</span>${esc(c.name)}</a>`).join("")}
+</section>
+
+${noel ? productRow("cadeaux", "🎁 Idées cadeaux de Noël", noel.items.map((i) => byId[i.product]), "./", `guides/${noel.id}.html`) : ""}
+${productRow("petits-prix", "💸 Petits prix : moins de 15 €", products.filter((p) => p.price < 15).sort((a, b) => a.price - b.price), "./")}
+${productRow("top", "⭐ Les mieux notés par la rédaction", byScore.slice(0, 12), "./")}
 
 <section id="guides">
-  <h2>Nos guides d'achat</h2>
+  <div class="row-head"><h2>📖 Nos guides d'achat</h2></div>
   <div class="guides">${guides.map((g) => guideCard(g, "./")).join("")}</div>
 </section>
 
-<section>
-  <h2>Les mieux notés par la rédaction</h2>
-  <div class="grid">${top.map((p) => productCard(p, "./")).join("")}</div>
-  <p class="small">${priceNote}</p>
-</section>
-
-<section id="categories">
-  <h2>Par catégorie</h2>
-  <div class="cats">${categories
-    .map((c) => `<a class="cat" href="categories/${c.id}.html"><span>${c.emoji}</span><strong>${esc(c.name)}</strong><small>${esc(c.description)}</small></a>`)
-    .join("")}</div>
-</section>`,
+${categories
+  .map((c) => productRow(`rayon-${c.id}`, `${c.emoji} Rayon ${esc(c.name)}`, products.filter((p) => p.category === c.id).sort((a, b) => b.score - a.score), "./", `categories/${c.id}.html`))
+  .join("\n")}
+<p class="small">${priceNote}</p>`,
   })
 );
 
-// Catégories
+// Bloc de filtres et de tri, partagé par les rayons et la recherche
+const filters = (withCats) => `<aside class="filters">
+  <h2>Filtrer</h2>
+  <form class="filter-form">
+    <fieldset><legend>Prix</legend>
+      <label><input type="checkbox" name="prix" value="0-15"> Moins de 15${NBSP}€</label>
+      <label><input type="checkbox" name="prix" value="15-30"> De 15 à 30${NBSP}€</label>
+      <label><input type="checkbox" name="prix" value="30-60"> De 30 à 60${NBSP}€</label>
+      <label><input type="checkbox" name="prix" value="60-99999"> Plus de 60${NBSP}€</label>
+    </fieldset>
+    <fieldset><legend>Note de la rédaction</legend>
+      <label><input type="checkbox" name="note" value="9"> 9/10 et plus</label>
+      <label><input type="checkbox" name="note" value="8.5"> 8,5/10 et plus</label>
+    </fieldset>
+    ${withCats ? `<fieldset><legend>Rayon</legend>${categories.map((c) => `<label><input type="checkbox" name="cat" value="${c.id}"> ${esc(c.name)}</label>`).join("")}</fieldset>` : ""}
+  </form>
+</aside>`;
+const toolbar = `<div class="toolbar"><span class="count"></span><label>Trier par <select class="sort">
+  <option value="score">Les mieux notés</option><option value="prix-asc">Prix croissant</option><option value="prix-desc">Prix décroissant</option><option value="nom">Nom (A à Z)</option>
+</select></label></div>`;
+
+// Rayons
 for (const c of categories) {
   const list = products.filter((p) => p.category === c.id).sort((a, b) => b.score - a.score);
   const page = `categories/${c.id}.html`;
@@ -214,13 +292,42 @@ for (const c of categories) {
       head: breadcrumbLd([["Accueil", ""], [c.name, page]]),
       body: `
 <p class="crumbs"><a href="../index.html">Accueil</a> › ${esc(c.name)}</p>
-<h1>${c.emoji} ${esc(c.name)}</h1>
-<p class="lead">${esc(c.description)}</p>
-<div class="grid">${list.map((p) => productCard(p, "../")).join("")}</div>
-<p class="small">${priceNote}</p>`,
+<div class="rayon-head"><span>${c.emoji}</span><div><h1>${esc(c.name)}</h1><p class="lead">${esc(c.description)}</p></div></div>
+<div class="listing">
+  ${filters(false)}
+  <div class="listing-main">
+    ${toolbar}
+    <div class="grid">${list.map((p) => productCard(p, "../")).join("")}</div>
+    <p class="empty" hidden>Aucun produit ne correspond à ces filtres.</p>
+    <p class="small">${priceNote}</p>
+  </div>
+</div>`,
     })
   );
 }
+
+// Recherche (tout se fait dans le navigateur, sans serveur)
+write(
+  "recherche.html",
+  layout({
+    title: `Recherche · ${config.siteName}`,
+    description: "Rechercher un produit ou un ustensile de cuisine.",
+    page: "recherche.html",
+    head: `<meta name="robots" content="noindex">`,
+    body: `
+<p class="crumbs"><a href="index.html">Accueil</a> › Recherche</p>
+<h1 class="search-title">Tous nos produits</h1>
+<div class="listing" data-search>
+  ${filters(true)}
+  <div class="listing-main">
+    ${toolbar}
+    <div class="grid">${byScore.map((p) => productCard(p, "./")).join("")}</div>
+    <p class="empty" hidden>Aucun produit ne correspond à votre recherche. Essayez un autre mot, par exemple « café » ou « rangement ».</p>
+    <p class="small">${priceNote}</p>
+  </div>
+</div>`,
+  })
+);
 
 // Fiches produits
 for (const p of products) {
@@ -243,7 +350,7 @@ for (const p of products) {
   <div>
     <h1>${esc(p.name)}</h1>
     <p class="lead">${esc(p.short)}</p>
-    <p><span class="price big">env. ${euro(p.price)}</span> <span class="score">Note de la rédaction : ${p.score.toFixed(1).replace(".", ",")}/10</span></p>
+    ${badges(p)}<div class="product-price">${priceHtml(p.price, true)}<span class="score">Note de la rédaction : ${p.score.toFixed(1).replace(".", ",")}/10</span></div>
     <p class="small">${priceNote}</p>
     ${buyButton(p)}
   </div>
