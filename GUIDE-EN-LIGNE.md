@@ -36,12 +36,25 @@ Créez un secret pour chaque ligne (le nom exact à gauche, la valeur à droite)
 | `TELEGRAM_CHAT_ID` | L'identifiant de votre discussion avec le bot |
 | `AMAZON_CLIENT_ID` | Identifiant de la Creators API (Amazon Partenaires) |
 | `AMAZON_CLIENT_SECRET` | Secret de la Creators API |
+| `AWIN_FEEDS` | Les adresses de téléchargement des flux produits Awin, une par ligne |
 
 Ces valeurs s'obtiennent en suivant **site/GUIDE-CONFIGURATION.md**. C'est la **seule fois** où le PC sert : il faut une connexion initiale pour récupérer les jetons. Ensuite, tout tourne en ligne.
 
 > 🔒 Ne collez jamais ces valeurs ailleurs que dans le coffre-fort GitHub : ni dans le code, ni dans une conversation.
 
 Vous pouvez faire l'étape 5 plus tard : sans accès, la routine fabrique quand même les vidéos et met le site à jour.
+
+### Marques partenaires avec vraies photos (Awin)
+Awin est une plateforme d'affiliation où les marques (par exemple KitchenAid, Kenwood, Braun) fournissent leur catalogue complet : photos, prix et liens. La routine le lit chaque jour et ajoute ces produits au site, dans les bons rayons.
+1. Inscription éditeur sur **awin.com** (choisissez la région France). Awin demande 1 € remboursé sur le premier paiement, pour vérifier le compte. Les paiements hors Europe passent par **Payoneer**.
+2. Indiquez l'adresse du site : `https://kakashitsuya-code.github.io/cuisine-astucieuse`, thème « Maison et cuisine ».
+3. Une fois accepté : **Annonceurs** → cherchez « cuisine », « électroménager », « ustensiles » → **Rejoindre le programme** pour chaque marque. Chaque marque accepte ou refuse.
+4. Pour chaque marque acceptée : **Boîte à outils** → **Create-a-Feed** (flux de produits) → choisissez la marque, langue français, format **CSV**, compression **gzip** → copiez l'adresse de téléchargement.
+5. Rangez toutes les adresses (une par ligne) dans le secret `AWIN_FEEDS`. C'est fini : dès la routine suivante, les produits apparaissent sur le site.
+
+> 🔒 Ces adresses contiennent votre clé Awin : rangez-les uniquement dans le coffre-fort GitHub.
+
+Réglages possibles dans `site/config.json`, rubrique `"awin"` : `maxPerMerchant` (40 produits par marque par défaut), `maxPrice` (600 € par défaut), `exclude` (mots à écarter, par exemple `["pièce détachée"]`).
 
 ### Vraies photos et vrais prix Amazon (plus tard)
 Amazon interdit de copier ses photos et ses prix à la main ou par un robot de lecture. Il faut passer par son API officielle, la **Creators API**, qui remplace l'ancienne PA-API 5 fermée en mai 2026.

@@ -16,7 +16,8 @@
     ],
     "cons": [
       "Utiliser toujours le pare-doigts fourni"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1599448191905-7bedab8ced59"
   },
   {
     "id": "hachoir-manuel-tirette",
@@ -35,7 +36,8 @@
     ],
     "cons": [
       "Petite capacité"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1677751632736-f0e9800186d2"
   },
   {
     "id": "eplucheur-julienne",
@@ -54,7 +56,8 @@
     ],
     "cons": [
       "Les têtes se perdent facilement"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1579446155503-f01a57693728"
   },
   {
     "id": "spiraliseur-legumes",
@@ -73,7 +76,8 @@
     ],
     "cons": [
       "Encombrant à ranger"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1720931782210-4ffd1f836b63"
   },
   {
     "id": "planche-decouper-bambou",
@@ -92,7 +96,8 @@
     ],
     "cons": [
       "À huiler de temps en temps"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1662490881538-dc9419784bc3"
   },
   {
     "id": "friteuse-sans-huile",
@@ -111,7 +116,8 @@
     ],
     "cons": [
       "Prend de la place sur le plan de travail"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d"
   },
   {
     "id": "thermometre-cuisson",
@@ -130,7 +136,8 @@
     ],
     "cons": [
       "Fonctionne sur pile"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1558030006-450675393462"
   },
   {
     "id": "cuiseur-oeufs",
@@ -149,7 +156,8 @@
     ],
     "cons": [
       "Appareil à usage unique"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1617611647086-bccca8c2cf84"
   },
   {
     "id": "poele-antiadhesive",
@@ -168,7 +176,8 @@
     ],
     "cons": [
       "Éviter les ustensiles en métal"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1760192716247-382af2aa9b35"
   },
   {
     "id": "cuiseur-vapeur",
@@ -187,7 +196,8 @@
     ],
     "cons": [
       "Encombrant"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1781682627658-9ea34602351e"
   },
   {
     "id": "boites-hermetiques-verre",
@@ -206,7 +216,8 @@
     ],
     "cons": [
       "Plus lourd que le plastique"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1543352632-5a4b24e4d2a6"
   },
   {
     "id": "machine-sous-vide",
@@ -225,7 +236,8 @@
     ],
     "cons": [
       "Il faut acheter des sacs spécifiques"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1768703182002-4410c9d35379"
   },
   {
     "id": "distributeur-cereales",
@@ -244,7 +256,8 @@
     ],
     "cons": [
       "Démontage un peu long pour le nettoyer"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1521483451569-e33803c0330c"
   },
   {
     "id": "etagere-placard",
@@ -263,7 +276,8 @@
     ],
     "cons": [
       "Charge limitée"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1783094269403-8b1278318928"
   },
   {
     "id": "pinces-sacs",
@@ -282,7 +296,8 @@
     ],
     "cons": [
       "Rien de révolutionnaire"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1783094270152-fa92658b45b4"
   },
   {
     "id": "balance-cuisine",
@@ -301,7 +316,8 @@
     ],
     "cons": [
       "Fonctionne sur pile"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1753091122032-ddfb454849cc"
   },
   {
     "id": "moules-silicone",
@@ -320,7 +336,8 @@
     ],
     "cons": [
       "Poser sur une plaque pour l'enfourner"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1767634480773-37e4b962fa1d"
   },
   {
     "id": "fouet-electrique",
@@ -339,7 +356,8 @@
     ],
     "cons": [
       "Un peu bruyant"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1786695144564-d1cd05367032"
   },
   {
     "id": "tapis-cuisson",
@@ -358,7 +376,8 @@
     ],
     "cons": [
       "Ne pas couper dessus"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1639694171537-250e3d924b6c"
   },
   {
     "id": "poche-douilles",
@@ -377,7 +396,8 @@
     ],
     "cons": [
       "Demande un peu d'entraînement"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1607478900766-efe13248b125"
   },
   {
     "id": "mousseur-lait",
@@ -396,7 +416,8 @@
     ],
     "cons": [
       "Fonctionne sur pile"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1502462041640-b3d7e50d0662"
   },
   {
     "id": "cafetiere-piston",
@@ -415,7 +436,8 @@
     ],
     "cons": [
       "Un peu de marc au fond de la tasse"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1561336062-d28ae6bfcca8"
   },
   {
     "id": "moulin-cafe-electrique",
@@ -434,7 +456,8 @@
     ],
     "cons": [
       "Mouture pas parfaitement régulière"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1447933601403-0c6688de566e"
   },
   {
     "id": "blender-portable",
@@ -453,7 +476,8 @@
     ],
     "cons": [
       "Petite contenance"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1757597738356-11d378869593"
   },
   {
     "id": "bouilloire-temperature",
@@ -472,7 +496,8 @@
     ],
     "cons": [
       "Plus chère qu'une bouilloire classique"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1594213114663-d94db9b17125"
   },
   {
     "id": "brosse-distributrice",
@@ -491,7 +516,8 @@
     ],
     "cons": [
       "Le manche peut goutter"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1736433622548-4adbbc1c2cf2"
   },
   {
     "id": "egouttoir-pliable",
@@ -510,7 +536,8 @@
     ],
     "cons": [
       "Dépend de la largeur de l'évier"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1780928368091-f7dfdfe0e050"
   },
   {
     "id": "nettoyeur-micro-ondes",
@@ -529,7 +556,8 @@
     ],
     "cons": [
       "Usage unique"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1585659722983-3a675dabf23d"
   },
   {
     "id": "lavettes-microfibre",
@@ -548,7 +576,8 @@
     ],
     "cons": [
       "Éviter l'adoucissant au lavage"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1556912173-3bb406ef7e77"
   },
   {
     "id": "poubelle-tri",
@@ -567,7 +596,8 @@
     ],
     "cons": [
       "Plus encombrante qu'une poubelle simple"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1611284446314-60a58ac0deb9"
   },
   {
     "id": "couteau-chef-inox",
@@ -586,7 +616,8 @@
     ],
     "cons": [
       "À affûter régulièrement"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1622021142947-da7dedc7c39a"
   },
   {
     "id": "rape-zestes-parmesan",
@@ -605,7 +636,8 @@
     ],
     "cons": [
       "Lame très coupante"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1760390952355-a6b9cf50a7a2"
   },
   {
     "id": "presse-ail-inox",
@@ -624,7 +656,8 @@
     ],
     "cons": [
       "À rincer tout de suite après usage"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1636210589096-a53d5dacd702"
   },
   {
     "id": "essoreuse-salade",
@@ -643,7 +676,8 @@
     ],
     "cons": [
       "Prend un peu de place"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd"
   },
   {
     "id": "ciseaux-cuisine",
@@ -662,7 +696,8 @@
     ],
     "cons": [
       "Pas pour les os épais"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1551772413-6c1b7dc18548"
   },
   {
     "id": "cocotte-fonte",
@@ -681,7 +716,8 @@
     ],
     "cons": [
       "Lourde"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1695088224596-11649459b191"
   },
   {
     "id": "gaufrier-electrique",
@@ -700,7 +736,8 @@
     ],
     "cons": [
       "Appareil à usage précis"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1562376552-0d160a2f238d"
   },
   {
     "id": "cuiseur-riz",
@@ -719,7 +756,8 @@
     ],
     "cons": [
       "Un appareil de plus sur le plan de travail"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6"
   },
   {
     "id": "grille-pain",
@@ -738,7 +776,8 @@
     ],
     "cons": [
       "Fentes parfois étroites pour le pain de campagne"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666"
   },
   {
     "id": "appareil-croque",
@@ -757,7 +796,8 @@
     ],
     "cons": [
       "Plaques non amovibles sur certains modèles"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1528736235302-52922df5c122"
   },
   {
     "id": "spray-huile",
@@ -776,7 +816,8 @@
     ],
     "cons": [
       "À nettoyer de temps en temps"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1765118527220-da9c7a560b13"
   },
   {
     "id": "pots-epices",
@@ -795,7 +836,8 @@
     ],
     "cons": [
       "Il faut transvaser les épices"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1757802261964-a8e03ed98981"
   },
   {
     "id": "sacs-silicone",
@@ -814,7 +856,8 @@
     ],
     "cons": [
       "Plus chers à l'achat que des sacs jetables"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1732347211038-f12fe2473fb9"
   },
   {
     "id": "range-couvercles",
@@ -833,7 +876,8 @@
     ],
     "cons": [
       "À mesurer avant d'acheter"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1557212060-dd397c79fa5a"
   },
   {
     "id": "emballages-cire",
@@ -852,7 +896,8 @@
     ],
     "cons": [
       "Pas pour la viande crue"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1542838132-92c53300491e"
   },
   {
     "id": "derouleur-3-en-1",
@@ -871,7 +916,8 @@
     ],
     "cons": [
       "Encombrant sur un petit plan de travail"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1759239572496-4ec13e7643d6"
   },
   {
     "id": "robot-patissier",
@@ -890,7 +936,8 @@
     ],
     "cons": [
       "Investissement important"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1616901166077-4d3ed3502cd4"
   },
   {
     "id": "rouleau-patisserie",
@@ -909,7 +956,8 @@
     ],
     "cons": [
       "Un peu plus cher qu'un rouleau classique"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1785064910749-6be01d5a39ce"
   },
   {
     "id": "spatules-silicone",
@@ -928,7 +976,8 @@
     ],
     "cons": [
       "Choisir une seule pièce, sans jointure"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1607662256021-751dc3939f2b"
   },
   {
     "id": "moule-tarte",
@@ -947,7 +996,8 @@
     ],
     "cons": [
       "Pas pour les préparations très liquides"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1778448699282-ec9834cb5812"
   },
   {
     "id": "cercles-patisserie",
@@ -966,7 +1016,8 @@
     ],
     "cons": [
       "Demande un peu de pratique"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1773418264113-4206f83e4aa7"
   },
   {
     "id": "extracteur-jus",
@@ -985,7 +1036,8 @@
     ],
     "cons": [
       "Nettoyage un peu long"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1613478223719-2ab802602423"
   },
   {
     "id": "theiere-infuseur",
@@ -1004,7 +1056,8 @@
     ],
     "cons": [
       "Fragile en cas de choc"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1771276046000-db7d015ef334"
   },
   {
     "id": "carafe-filtrante",
@@ -1023,7 +1076,8 @@
     ],
     "cons": [
       "Filtres à changer régulièrement"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1620877138710-e086a5f24b46"
   },
   {
     "id": "machine-eau-petillante",
@@ -1042,7 +1096,8 @@
     ],
     "cons": [
       "Recharges de gaz à prévoir"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1759692586961-af88fb3b55c7"
   },
   {
     "id": "bouteille-isotherme",
@@ -1061,7 +1116,8 @@
     ],
     "cons": [
       "Ne passe pas toujours au lave-vaisselle"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1706007837232-3b87661717a0"
   },
   {
     "id": "eponges-lavables",
@@ -1080,7 +1136,8 @@
     ],
     "cons": [
       "Un peu moins abrasives"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1761058580231-97c253947fb0"
   },
   {
     "id": "tapis-evier",
@@ -1099,7 +1156,8 @@
     ],
     "cons": [
       "À rincer régulièrement"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1775359924006-557dba8c862b"
   },
   {
     "id": "goupillon-bouteilles",
@@ -1118,7 +1176,8 @@
     ],
     "cons": [
       "Usage limité"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1517163544645-d4c2e89ed3eb"
   },
   {
     "id": "seau-compost",
@@ -1137,7 +1196,8 @@
     ],
     "cons": [
       "Filtre à changer de temps en temps"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1716903282677-3a1b5c936b41"
   },
   {
     "id": "gants-vaisselle",
@@ -1156,6 +1216,7 @@
     ],
     "cons": [
       "Choisir la bonne taille"
-    ]
+    ],
+    "photo": "https://images.unsplash.com/photo-1631832722590-d09f1f8c85fc"
   }
 ]

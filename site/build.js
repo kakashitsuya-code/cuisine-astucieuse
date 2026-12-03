@@ -11,6 +11,8 @@ const config = read("config.json");
 const categories = read("data/categories.json");
 const products = read("data/products.json");
 const guides = read("data/guides.json");
+// Produits des marques partenaires (flux Awin), s'ils ont été importés
+const partners = fs.existsSync(path.join(root, "data/partenaires.json")) ? read("data/partenaires.json") : [];
 const out = path.join(root, "dist");
 const siteUrl = config.siteUrl.replace(/\/$/, "");
 
@@ -104,7 +106,7 @@ ${demo}
     </div>
   </nav>
 </header>
-<p class="disclosure wrap">Publicité : ce site contient des liens affiliés. En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises, sans aucun surcoût pour vous.</p>
+<p class="disclosure wrap">Publicité : ce site contient des liens affiliés. En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises${partners.length ? ", ainsi que sur les achats faits chez nos marques partenaires" : ""}, sans aucun surcoût pour vous.</p>
 <main class="wrap">
 ${body}
 </main>
@@ -177,9 +179,14 @@ function priceBlock(p, big = false) {
   return `<span class="budget${big ? " budget-big" : ""}">Budget : ${budget(p.price)}</span><small>Prix exact sur Amazon.fr</small>`;
 }
 
-function picture(p) {
+function picture(p, big = false) {
   const l = live(p);
-  return l && l.image ? `<img src="${esc(l.image)}" alt="${esc(p.name)}" loading="lazy">` : p.emoji;
+  if (l && l.image) return `<img src="${esc(l.image)}" alt="${esc(p.name)}" loading="lazy">`;
+  // Photo d'ambiance libre de droits (Unsplash) : illustre l'usage, pas le modèle exact vendu.
+  if (p.photo) {
+    return `<img class="ambiance" src="${esc(p.photo)}?auto=format&fit=crop&w=${big ? 900 : 480}&h=${big ? 600 : 360}&q=70" alt="${esc(p.name)} (photo d'illustration)" loading="lazy"><span class="illu">Photo d'illustration</span>`;
+  }
+  return p.emoji;
 }
 
 // Badges honnêtes : basés sur la note de la rédaction et le prix, jamais de fausse promotion.
@@ -213,6 +220,40 @@ function productRow(id, title, list, base, moreHref) {
   <div class="row-scroller">
     <button class="row-arrow row-prev" type="button" aria-label="Précédent">‹</button>
     <div class="row">${list.map((p) => productCard(p, base)).join("")}</div>
+    <button class="row-arrow row-next" type="button" aria-label="Suivant">›</button>
+  </div>
+</section>`;
+}
+
+// ---------- Produits des marques partenaires (flux Awin) ----------
+// Photo et prix viennent du catalogue de la marque, relu chaque jour. Au-delà de 3 jours sans
+// mise à jour, on n'affiche plus le prix mais une gamme de budget.
+const PARTNER_MAX_AGE_MS = 3 * 24 * 60 * 60 * 1000;
+const partnerFresh = (q) => Date.now() - new Date(q.updatedAt).getTime() < PARTNER_MAX_AGE_MS;
+function partnerCard(q) {
+  const c = catById[q.category];
+  const fresh = partnerFresh(q);
+  const price = fresh
+    ? `${priceHtml(q.price)}<small>Prix chez ${esc(q.merchant)} au ${new Date(q.updatedAt).toLocaleDateString("fr-FR", { timeZone: "Europe/Paris" })}${q.delivery === 0 ? " · livraison offerte" : ""}</small>`
+    : `<span class="budget">Budget : ${budget(q.price)}</span><small>Prix exact chez ${esc(q.merchant)}</small>`;
+  return `<article class="card card-partner" data-price="${q.price}" data-score="0" data-name="${esc(q.name.toLowerCase())}" data-cat="${q.category}">
+  <div class="tags"><span class="tag tag-brand">${esc(q.merchant)}</span></div>
+  <a class="card-link" href="${esc(q.link)}" target="_blank" rel="sponsored nofollow noopener">
+    <div class="thumb"><img src="${esc(q.image)}" alt="${esc(q.name)}" loading="lazy"></div>
+    <span class="card-cat">${esc(c ? c.name : "")}</span>
+    <h3>${esc(q.name)}</h3>
+  </a>
+  <div class="card-price">${price}</div>
+  <a class="btn btn-card" href="${esc(q.link)}" target="_blank" rel="sponsored nofollow noopener">Voir chez ${esc(q.merchant)}</a>
+</article>`;
+}
+function partnerRow(id, title, list) {
+  if (!list.length) return "";
+  return `<section class="row-section" id="${id}">
+  <div class="row-head"><h2>${title}</h2></div>
+  <div class="row-scroller">
+    <button class="row-arrow row-prev" type="button" aria-label="Précédent">‹</button>
+    <div class="row">${list.map(partnerCard).join("")}</div>
     <button class="row-arrow row-next" type="button" aria-label="Suivant">›</button>
   </div>
 </section>`;
@@ -276,6 +317,7 @@ write(
 </section>
 
 ${noel ? productRow("cadeaux", "🎁 Idées cadeaux de Noël", noel.items.map((i) => byId[i.product]), "./", `guides/${noel.id}.html`) : ""}
+${partnerRow("marques", "🏷️ Chez nos marques partenaires", partners.slice(0, 24))}
 ${productRow("petits-prix", "💸 Petits prix : moins de 15 €", products.filter((p) => p.price < 15).sort((a, b) => a.price - b.price), "./")}
 ${productRow("top", "⭐ Les mieux notés par la rédaction", byScore.slice(0, 12), "./")}
 
@@ -331,7 +373,7 @@ for (const c of categories) {
   ${filters(false)}
   <div class="listing-main">
     ${toolbar}
-    <div class="grid">${list.map((p) => productCard(p, "../")).join("")}</div>
+    <div class="grid">${list.map((p) => productCard(p, "../")).join("")}${partners.filter((q) => q.category === c.id).map(partnerCard).join("")}</div>
     <p class="empty" hidden>Aucun produit ne correspond à ces filtres.</p>
     <p class="small">${priceNote}</p>
   </div>
@@ -355,7 +397,7 @@ write(
   ${filters(true)}
   <div class="listing-main">
     ${toolbar}
-    <div class="grid">${byScore.map((p) => productCard(p, "./")).join("")}</div>
+    <div class="grid">${byScore.map((p) => productCard(p, "./")).join("")}${partners.map(partnerCard).join("")}</div>
     <p class="empty" hidden>Aucun produit ne correspond à votre recherche. Essayez un autre mot, par exemple « café » ou « rangement ».</p>
     <p class="small">${priceNote}</p>
   </div>
@@ -380,7 +422,7 @@ for (const p of products) {
       body: `
 <p class="crumbs"><a href="../index.html">Accueil</a> › <a href="../categories/${c.id}.html">${esc(c.name)}</a> › ${esc(p.name)}</p>
 <div class="product">
-  <div class="product-thumb">${picture(p)}</div>
+  <div class="product-thumb">${picture(p, true)}</div>
   <div>
     <h1>${esc(p.name)}</h1>
     <p class="lead">${esc(p.short)}</p>
@@ -494,6 +536,7 @@ write(
 <p>Les textes et la présentation de ce site sont la propriété de l'éditeur. Les noms de produits et de marques cités appartiennent à leurs propriétaires respectifs. Amazon et le logo Amazon sont des marques d'Amazon.com, Inc. ou de ses filiales.</p>
 <h2>Liens affiliés et publicité</h2>
 <p>Ce site contient des liens affiliés, notamment vers Amazon.fr. En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises. Ces liens n'entraînent aucun surcoût pour l'acheteur.</p>
+<p>Les photos marquées « Photo d'illustration » proviennent d'Unsplash (licence Unsplash, usage commercial autorisé). Elles illustrent l'usage du produit et ne représentent pas forcément le modèle exact vendu.</p>${partners.length ? `<p>Certains liens mènent vers des marques partenaires par l'intermédiaire de la plateforme d'affiliation Awin : nous percevons alors une commission sur les achats effectués. Les photos et les prix de ces produits proviennent des catalogues fournis par les marques et sont mis à jour chaque jour ; seul le prix affiché sur le site de la marque au moment de l'achat fait foi.</p>` : ""}
 <h2>Prix et disponibilité</h2>
 <p>Lorsqu'un prix est affiché, il provient d'Amazon.fr à la date et à l'heure indiquées, en euros TTC, et peut changer à tout moment. À défaut, seule une gamme de budget indicative est donnée. Seuls le prix et la disponibilité affichés sur le site du vendeur au moment de l'achat font foi. La vente, la livraison, les retours et la garantie relèvent exclusivement du vendeur.</p>
 <h2>Données personnelles</h2>

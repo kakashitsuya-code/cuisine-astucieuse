@@ -29,6 +29,12 @@ function budgetVoice(n) {
 // Adresse du site lisible à l'écran (sans https://).
 const domain = (config) => config.siteUrl.replace(/^https?:\/\//, "").replace(/\/$/, "");
 
+// Photo de la scène : photo d'ambiance libre de droits (une vidéo reste en ligne trop longtemps
+// pour y mettre une photo Amazon, qui doit avoir moins de 24 h).
+function photoUrl(p) {
+  return p.photo ? p.photo + "?auto=format&fit=crop&w=900&h=700&q=80" : null;
+}
+
 function lower1(s) {
   return s.charAt(0).toLowerCase() + s.slice(1);
 }
@@ -44,8 +50,8 @@ function productScript(p, config) {
   const ordinals = ["Premier atout", "Deuxième atout", "Et en plus"];
 
   const scenes = [
-    { kind: "hook", emoji: p.emoji, title: pick(hooks, p.id), voice: pick(hooks, p.id) },
-    { kind: "product", emoji: p.emoji, title: p.name, subtitle: p.short, voice: `${p.name}. ${p.short}` },
+    { kind: "hook", emoji: p.emoji, image: photoUrl(p), title: pick(hooks, p.id), voice: pick(hooks, p.id) },
+    { kind: "product", emoji: p.emoji, image: photoUrl(p), title: p.name, subtitle: p.short, voice: `${p.name}. ${p.short}` },
     ...p.pros.slice(0, 3).map((pro, i) => ({
       kind: "benefit",
       emoji: "✅",
@@ -98,6 +104,7 @@ function guideScript(g, byId, config) {
       return {
         kind: "rank",
         emoji: p.emoji,
+        image: photoUrl(p),
         rank,
         title: p.name,
         subtitle: `${item.badge} · ${budgetScreen(p.price)}`,

@@ -87,6 +87,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           AMAZON_CLIENT_ID: ${{ secrets.AMAZON_CLIENT_ID }}
           AMAZON_CLIENT_SECRET: ${{ secrets.AMAZON_CLIENT_SECRET }}
+          AWIN_FEEDS: ${{ secrets.AWIN_FEEDS }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           if [ "${{ inputs.simulation }}" = "true" ]; then node daily.js --simulation; else node daily.js; fi \
@@ -110,7 +111,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Journal complet de la dernière exécution (pour diagnostiquer sans accès administrateur)
           cp "$(ls -t logs/*.log 2>/dev/null | head -1)" logs/derniere-execution.log 2>/dev/null || true
-          for f in data/products.json video/state.json publish/published.json logs/runs.json logs/derniere-execution.log; do
+          for f in data/products.json data/partenaires.json video/state.json publish/published.json logs/runs.json logs/derniere-execution.log; do
             [ -f "$f" ] && git add -f "$f"
           done
           git diff --cached --quiet || (git commit -m "Routine du $(date +%F)" && git push)

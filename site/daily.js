@@ -43,6 +43,7 @@ function step(name, file, args = []) {
   const before = readJson(publishedFile, {});
 
   step("Photos et prix Amazon", "amazon/update-products.js");
+  step("Catalogues des marques partenaires (Awin)", "partenaires/awin.js");
   const siteOut = step("Mise à jour du site", "build.js");
   const videoOut = step("Fabrication de la vidéo du jour", "video/make-video.js");
   let pubOut = null;

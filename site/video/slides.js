@@ -59,6 +59,9 @@ function frameHtml(scene, caption, progress, brand) {
   .ad { position: absolute; top: 130px; width: 100%; text-align: center; font-size: 30px; font-weight: 600; opacity: .7; }
   .stage { position: absolute; top: 230px; left: 80px; right: 80px; height: 1000px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 40px; }
   .emoji { font-size: 340px; line-height: 1; filter: drop-shadow(0 30px 40px rgba(0,0,0,.18)); font-family: "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
+  .photo { position: relative; width: 900px; height: 640px; border-radius: 44px; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,.25); flex: none; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .photo span { position: absolute; left: 22px; bottom: 20px; background: rgba(20,14,10,.65); color: #fff; font-size: 26px; font-weight: 600; padding: 6px 16px; border-radius: 12px; }
   .title { font-size: ${scene.title.length > 40 ? 76 : 92}px; font-weight: 800; line-height: 1.12; }
   .subtitle { font-size: 50px; font-weight: 500; opacity: .85; line-height: 1.3; }
   .rank { position: absolute; top: -10px; left: 0; background: #e2672a; color: #fff; font-size: 110px; font-weight: 900; padding: 10px 44px; border-radius: 40px; }
@@ -72,7 +75,7 @@ function frameHtml(scene, caption, progress, brand) {
   <div class="ad">Publicité · liens affiliés</div>
   <div class="stage">
     ${badge}
-    <div class="emoji">${scene.emoji}</div>
+    ${scene.image ? `<div class="photo"><img src="${esc(scene.image)}"><span>Photo d'illustration</span></div>` : `<div class="emoji">${scene.emoji}</div>`}
     <div class="title">${esc(scene.title)}</div>
     ${scene.subtitle ? `<div class="subtitle">${esc(scene.subtitle)}</div>` : ""}
   </div>
@@ -92,7 +95,7 @@ async function renderFrames(timeline, total, dir, brand) {
     const files = [];
     for (let i = 0; i < timeline.length; i++) {
       const t = timeline[i];
-      await page.setContent(frameHtml(t.scene, t.caption, (t.start + t.duration) / total, brand));
+      await page.setContent(frameHtml(t.scene, t.caption, (t.start + t.duration) / total, brand), { waitUntil: t.scene.image ? "networkidle0" : "load", timeout: 30000 }).catch(() => {});
       const file = path.join(dir, `frame-${String(i).padStart(3, "0")}.png`);
       await page.screenshot({ path: file });
       files.push(file);
