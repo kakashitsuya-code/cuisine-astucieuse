@@ -42,6 +42,7 @@ function step(name, file, args = []) {
   const publishedFile = path.join(root, "publish", "published.json");
   const before = readJson(publishedFile, {});
 
+  step("Photos et prix Amazon", "amazon/update-products.js");
   const siteOut = step("Mise à jour du site", "build.js");
   const videoOut = step("Fabrication de la vidéo du jour", "video/make-video.js");
   let pubOut = null;

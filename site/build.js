@@ -48,7 +48,7 @@ function buyButton(p, label = "Voir le prix sur Amazon.fr") {
 }
 
 // Tant que les prix ne viennent pas de l'API Amazon, ce sont des estimations : on l'indique clairement.
-const priceNote = `Prix TTC indicatifs (estimation au ${dateCourte(today)}). Le prix exact et à jour est affiché sur Amazon.fr.`;
+const priceNote = `Les prix et la disponibilité peuvent changer. Seul le prix affiché sur Amazon.fr au moment de l'achat fait foi.`;
 
 function jsonLd(obj) {
   return `<script type="application/ld+json">${JSON.stringify(obj)}</script>`;
@@ -132,7 +132,7 @@ ${body}
     </div>
     <div>
       <p><strong>Bon à savoir</strong></p>
-      <p class="small">Prix TTC indicatifs, en euros. Livraison, retours et service client sont assurés par le vendeur (Amazon.fr). Ce site ne dépose aucun cookie.</p>
+      <p class="small">Prix en euros TTC, à vérifier sur Amazon.fr. Livraison, retours et service client sont assurés par le vendeur (Amazon.fr). Ce site ne dépose aucun cookie.</p>
     </div>
   </div>
   <p class="wrap small copyright">© ${today.getFullYear()} ${esc(config.siteName)} · Amazon et le logo Amazon sont des marques d'Amazon.com, Inc. ou de ses filiales.</p>
@@ -148,26 +148,60 @@ function priceHtml(n, big = false) {
   return `<span class="pr${big ? " pr-big" : ""}"><span class="pr-e">${e}</span><span class="pr-c">,${c}${NBSP}€</span></span>`;
 }
 
+// ---------- Prix et photos : règles du programme Partenaires Amazon ----------
+// Un prix ou une photo Amazon ne s'affiche que s'il vient de l'API officielle (champ p.live, rempli
+// par amazon/update-products.js) et date de moins de 24 heures. Sinon : gamme de budget et émoji.
+const LIVE_MAX_AGE_MS = 24 * 60 * 60 * 1000;
+function live(p) {
+  if (!p.live || !p.live.fetchedAt) return null;
+  return Date.now() - new Date(p.live.fetchedAt).getTime() < LIVE_MAX_AGE_MS ? p.live : null;
+}
+// Prix servant aux filtres et au tri : le vrai prix si disponible, sinon l'estimation.
+const sortPrice = (p) => (live(p) && live(p).price != null ? live(p).price : p.price);
+
+function budget(n) {
+  if (n < 15) return "Moins de 15" + NBSP + "€";
+  if (n < 30) return "15 à 30" + NBSP + "€";
+  if (n < 60) return "30 à 60" + NBSP + "€";
+  if (n < 100) return "60 à 100" + NBSP + "€";
+  return "Plus de 100" + NBSP + "€";
+}
+
+function priceBlock(p, big = false) {
+  const l = live(p);
+  if (l && l.price != null) {
+    const at = new Date(l.fetchedAt);
+    const quand = `${dateCourte(at)} à ${at.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" })}`;
+    return `${priceHtml(l.price, big)}<small>Prix Amazon.fr au ${quand}, susceptible de changer</small>`;
+  }
+  return `<span class="budget${big ? " budget-big" : ""}">Budget : ${budget(p.price)}</span><small>Prix exact sur Amazon.fr</small>`;
+}
+
+function picture(p) {
+  const l = live(p);
+  return l && l.image ? `<img src="${esc(l.image)}" alt="${esc(p.name)}" loading="lazy">` : p.emoji;
+}
+
 // Badges honnêtes : basés sur la note de la rédaction et le prix, jamais de fausse promotion.
 function badges(p) {
   const b = [];
   if (p.score >= 9) b.push(`<span class="tag tag-top">⭐ Top rédaction</span>`);
-  if (p.price < 15) b.push(`<span class="tag tag-low">Petit prix</span>`);
+  if (sortPrice(p) < 15) b.push(`<span class="tag tag-low">Petit prix</span>`);
   return b.length ? `<div class="tags">${b.join("")}</div>` : "";
 }
 
 function productCard(p, base) {
   const c = catById[p.category];
-  return `<article class="card" data-price="${p.price}" data-score="${p.score}" data-name="${esc(p.name.toLowerCase())}" data-cat="${p.category}">
+  return `<article class="card" data-price="${sortPrice(p)}" data-score="${p.score}" data-name="${esc(p.name.toLowerCase())}" data-cat="${p.category}">
   ${badges(p)}
   <a class="card-link" href="${base}produits/${p.id}.html">
-    <div class="thumb">${p.emoji}</div>
+    <div class="thumb">${picture(p)}</div>
     <span class="card-cat">${esc(c.name)}</span>
     <h3>${esc(p.name)}</h3>
   </a>
   <p class="card-short">${esc(p.short)}</p>
   <div class="card-rating" title="Note de la rédaction">${"★".repeat(Math.round(p.score / 2))}${"☆".repeat(5 - Math.round(p.score / 2))} <span>${p.score.toFixed(1).replace(".", ",")}/10</span></div>
-  <div class="card-price">${priceHtml(p.price)}<small>prix indicatif</small></div>
+  <div class="card-price">${priceBlock(p)}</div>
   <a class="btn btn-card" href="${esc(affiliateLink(p))}" target="_blank" rel="sponsored nofollow noopener">Voir l'offre</a>
 </article>`;
 }
@@ -346,11 +380,11 @@ for (const p of products) {
       body: `
 <p class="crumbs"><a href="../index.html">Accueil</a> › <a href="../categories/${c.id}.html">${esc(c.name)}</a> › ${esc(p.name)}</p>
 <div class="product">
-  <div class="product-thumb">${p.emoji}</div>
+  <div class="product-thumb">${picture(p)}</div>
   <div>
     <h1>${esc(p.name)}</h1>
     <p class="lead">${esc(p.short)}</p>
-    ${badges(p)}<div class="product-price">${priceHtml(p.price, true)}<span class="score">Note de la rédaction : ${p.score.toFixed(1).replace(".", ",")}/10</span></div>
+    ${badges(p)}<div class="product-price"><div class="card-price">${priceBlock(p, true)}</div><span class="score">Note de la rédaction : ${p.score.toFixed(1).replace(".", ",")}/10</span></div>
     <p class="small">${priceNote}</p>
     ${buyButton(p)}
   </div>
@@ -400,12 +434,12 @@ ${g.items
     const p = byId[item.product];
     return `<li class="rank">
   <div class="rank-num">${i + 1}</div>
-  <div class="rank-thumb">${p.emoji}</div>
+  <div class="rank-thumb">${picture(p)}</div>
   <div class="rank-body">
     <p class="badge">${esc(item.badge)}</p>
     <h2><a href="../produits/${p.id}.html">${esc(p.name)}</a></h2>
     <p>${esc(item.why)}</p>
-    <p><span class="price">env. ${euro(p.price)}</span></p>
+    <div class="card-price">${priceBlock(p)}</div>
     ${buyButton(p)}
   </div>
 </li>`;
@@ -461,7 +495,7 @@ write(
 <h2>Liens affiliés et publicité</h2>
 <p>Ce site contient des liens affiliés, notamment vers Amazon.fr. En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises. Ces liens n'entraînent aucun surcoût pour l'acheteur.</p>
 <h2>Prix et disponibilité</h2>
-<p>Les prix sont indiqués TTC, en euros, à titre indicatif : ce sont des estimations qui peuvent différer du prix réel. Seuls le prix et la disponibilité affichés sur le site du vendeur au moment de l'achat font foi. La vente, la livraison, les retours et la garantie relèvent exclusivement du vendeur.</p>
+<p>Lorsqu'un prix est affiché, il provient d'Amazon.fr à la date et à l'heure indiquées, en euros TTC, et peut changer à tout moment. À défaut, seule une gamme de budget indicative est donnée. Seuls le prix et la disponibilité affichés sur le site du vendeur au moment de l'achat font foi. La vente, la livraison, les retours et la garantie relèvent exclusivement du vendeur.</p>
 <h2>Données personnelles</h2>
 <p>Voir notre <a href="confidentialite.html">politique de confidentialité</a>.</p>`,
   })

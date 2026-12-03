@@ -9,11 +9,21 @@ function hash(s) {
   return h;
 }
 
-// Prix lisible à l'écran et à l'oral.
-const priceScreen = (n) => n.toFixed(2).replace(".", ",") + " €";
-function priceVoice(n) {
-  const [e, c] = n.toFixed(2).split(".");
-  return c === "00" ? `${e} euros` : `${e} euros ${c}`;
+// Une vidéo reste en ligne des mois : on n'y donne jamais de prix précis (Amazon impose
+// un prix daté de moins de 24 h), seulement une gamme de budget.
+function budgetScreen(n) {
+  if (n < 15) return "Moins de 15 €";
+  if (n < 30) return "15 à 30 €";
+  if (n < 60) return "30 à 60 €";
+  if (n < 100) return "60 à 100 €";
+  return "Plus de 100 €";
+}
+function budgetVoice(n) {
+  if (n < 15) return "moins de 15 euros";
+  if (n < 30) return "entre 15 et 30 euros";
+  if (n < 60) return "entre 30 et 60 euros";
+  if (n < 100) return "entre 60 et 100 euros";
+  return "plus de 100 euros";
 }
 
 // Adresse du site lisible à l'écran (sans https://).
@@ -26,7 +36,7 @@ function lower1(s) {
 // ---------- Vidéo « un produit » ----------
 function productScript(p, config) {
   const hooks = [
-    `Ce gadget à moins de ${Math.ceil(p.price)} euros va changer ta cuisine.`,
+    `Ce petit gadget va changer ta cuisine.`,
     `Tu ne connais pas encore ce gadget ? Tu vas l'adorer.`,
     `Le gadget de cuisine que tout le monde s'arrache en ce moment.`,
     `Arrête de galérer en cuisine, regarde plutôt ça.`,
@@ -53,9 +63,9 @@ function productScript(p, config) {
     {
       kind: "price",
       emoji: "🏷️",
-      title: `env. ${priceScreen(p.price)}`,
+      title: `Budget : ${budgetScreen(p.price)}`,
       subtitle: `Note de la rédaction : ${p.score.toFixed(1)}/10`,
-      voice: `Le tout pour environ ${priceVoice(p.price)}. Notre note : ${String(p.score.toFixed(1)).replace(".", " virgule ")} sur 10.`,
+      voice: `Côté budget, comptez ${budgetVoice(p.price)}, prix exact sur Amazon. Notre note : ${String(p.score.toFixed(1)).replace(".", " virgule ")} sur 10.`,
     },
     {
       kind: "cta",
@@ -71,7 +81,7 @@ function productScript(p, config) {
     scenes,
     post: {
       title: `${p.name} : ça vaut le coup ? #shorts`,
-      body: `${p.short}\n\n👉 Voir le prix : {{AFFILIATE:${p.id}}}\n📖 Tous nos guides : {{SITE}}`,
+      body: `${p.short}\n\n👉 Voir le prix du jour sur Amazon : {{AFFILIATE:${p.id}}}\n📖 Tous nos guides : {{SITE}}`,
       hashtags: ["cuisine", "astucecuisine", "gadgetcuisine", "ustensiles"],
     },
   };
@@ -90,7 +100,7 @@ function guideScript(g, byId, config) {
         emoji: p.emoji,
         rank,
         title: p.name,
-        subtitle: `${item.badge} · env. ${priceScreen(p.price)}`,
+        subtitle: `${item.badge} · ${budgetScreen(p.price)}`,
         voice: `Numéro ${rank} : ${p.name}. ${item.why.split(". ")[0].replace(/\.$/, "")}.`,
       };
     }),
@@ -116,4 +126,4 @@ function guideScript(g, byId, config) {
   };
 }
 
-module.exports = { productScript, guideScript, priceScreen };
+module.exports = { productScript, guideScript, budgetScreen };

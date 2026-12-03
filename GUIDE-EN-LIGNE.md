@@ -34,12 +34,21 @@ Créez un secret pour chaque ligne (le nom exact à gauche, la valeur à droite)
 | `FACEBOOK_PAGE_TOKEN` | Le jeton de Page durable |
 | `TELEGRAM_BOT_TOKEN` | Le jeton donné par BotFather |
 | `TELEGRAM_CHAT_ID` | L'identifiant de votre discussion avec le bot |
+| `AMAZON_CLIENT_ID` | Identifiant de la Creators API (Amazon Partenaires) |
+| `AMAZON_CLIENT_SECRET` | Secret de la Creators API |
 
 Ces valeurs s'obtiennent en suivant **site/GUIDE-CONFIGURATION.md**. C'est la **seule fois** où le PC sert : il faut une connexion initiale pour récupérer les jetons. Ensuite, tout tourne en ligne.
 
 > 🔒 Ne collez jamais ces valeurs ailleurs que dans le coffre-fort GitHub : ni dans le code, ni dans une conversation.
 
 Vous pouvez faire l'étape 5 plus tard : sans accès, la routine fabrique quand même les vidéos et met le site à jour.
+
+### Vraies photos et vrais prix Amazon (plus tard)
+Amazon interdit de copier ses photos et ses prix à la main ou par un robot de lecture. Il faut passer par son API officielle, la **Creators API**, qui remplace l'ancienne PA-API 5 fermée en mai 2026.
+- Elle s'ouvre seulement une fois que votre compte Amazon Partenaires a réalisé des **ventes** (au moins 3 ventes dans les 180 jours pour être validé). Amazon coupe l'accès après 30 jours sans vente.
+- Quand elle est disponible : Amazon Partenaires → **Outils** → **Creators API** → créer des identifiants, puis rangez-les dans les deux secrets `AMAZON_CLIENT_ID` et `AMAZON_CLIENT_SECRET`.
+- La routine récupère alors chaque jour la photo et le prix de chaque produit. Le prix est affiché avec sa date et son heure, et disparaît s'il a plus de 24 h (règle d'Amazon).
+- En attendant, le site et les vidéos affichent une **gamme de budget** (ex. « 15 à 30 € ») et renvoient vers Amazon.fr pour le prix exact.
 
 ## Étape 6 : premier lancement (test)
 1. Dans le dépôt : onglet **Actions** → si GitHub le demande, cliquez sur **I understand my workflows, go ahead and enable them**.

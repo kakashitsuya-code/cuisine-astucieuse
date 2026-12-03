@@ -10,7 +10,8 @@
     "connecter-facebook": "node publish/facebook.js --connecter",
     "installer-tache": "powershell -NoProfile -ExecutionPolicy Bypass -File tache/installer.ps1",
     "retirer-tache": "powershell -NoProfile -ExecutionPolicy Bypass -File tache/retirer.ps1",
-    "connecter-telegram": "node report/report.js --connecter-telegram"
+    "connecter-telegram": "node report/report.js --connecter-telegram",
+    "amazon": "node amazon/update-products.js"
   },
   "dependencies": {
     "ffmpeg-static": "^5.3.0",

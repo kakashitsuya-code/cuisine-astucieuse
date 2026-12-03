@@ -262,3 +262,9 @@ h2 { font-size: 24px; margin: 40px 0 16px; }
   .topbar { display: none; }
   .top-link + .top-link { display: none; }
 }
+
+/* Gamme de budget (sans prix) et vraies photos produits */
+.card-price { flex-wrap: wrap; }
+.budget { display: inline-block; background: var(--soft); color: var(--accent-dark); font-weight: 800; font-size: 14px; padding: 5px 10px; border-radius: 8px; white-space: nowrap; }
+.budget-big { font-size: 20px; padding: 8px 14px; }
+.thumb img, .product-thumb img, .rank-thumb img { width: 100%; height: 100%; object-fit: contain; padding: 10px; background: #fff; border-radius: 10px; }
