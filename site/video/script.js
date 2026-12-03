@@ -64,7 +64,7 @@ function productScript(p, config) {
       kind: "price",
       emoji: "🏷️",
       title: `Budget : ${budgetScreen(p.price)}`,
-      subtitle: `Note de la rédaction : ${p.score.toFixed(1)}/10`,
+      subtitle: `Note de la rédaction : ${p.score.toFixed(1).replace(".", ",")}/10`,
       voice: `Côté budget, comptez ${budgetVoice(p.price)}, prix exact sur Amazon. Notre note : ${String(p.score.toFixed(1)).replace(".", " virgule ")} sur 10.`,
     },
     {
