@@ -60,5 +60,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-03T19:00:53.927Z",
+    "durationSec": 178,
+    "simulation": false,
+    "site": true,
+    "video": "produit-robot-patissier",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]

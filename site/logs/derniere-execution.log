@@ -1,26 +1,17 @@
-[20:27:02] ===== Routine du jour (simulation) =====
-[20:27:02] ▶ Mise à jour du site
-[20:27:02]   Site généré dans dist/ : 30 produits, 6 catégories, 5 guides, 45 pages.
-[20:27:02] ▶ Fabrication de la vidéo du jour
-[20:27:24]   🎬 Vidéo : produit-thermometre-cuisson (8 scènes)
-[20:27:24]   🎙️  Voix off…
-[20:27:24]   🖼️  20 images…
-[20:27:24]   🎞️  Montage…
-[20:27:24]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-thermometre-cuisson.mp4 (29 s)
-[20:27:24] ▶ Publication
-[20:27:24]   [SIMULATION] youtube ← produit-thermometre-cuisson.mp4
-[20:27:24]   Titre : Thermomètre de cuisson numérique : ça vaut le coup ? #shorts
-[20:27:24]   Une viande cuite parfaitement à cœur, à chaque fois.
-[20:27:24]   👉 Voir le prix : https://www.amazon.fr/s?k=thermom%C3%A8tre%20cuisson%20num%C3%A9rique%20sonde&tag=VOTRE-TAG-21
-[20:27:24]   📖 Tous nos guides : https://kakashitsuya-code.github.io/cuisine-astucieuse
-[20:27:24]   Lien affilié : nous touchons une petite commission si vous achetez, sans surcoût pour vous.
-[20:27:24]   #cuisine #astucecuisine #gadgetcuisine #ustensiles
-[20:27:24]   [SIMULATION] facebook ← produit-thermometre-cuisson.mp4
-[20:27:24]   Titre : Thermomètre de cuisson numérique : ça vaut le coup ? #shorts
-[20:27:24]   Une viande cuite parfaitement à cœur, à chaque fois.
-[20:27:24]   👉 Voir le prix : https://www.amazon.fr/s?k=thermom%C3%A8tre%20cuisson%20num%C3%A9rique%20sonde&tag=VOTRE-TAG-21
-[20:27:24]   📖 Tous nos guides : https://kakashitsuya-code.github.io/cuisine-astucieuse
-[20:27:24]   Lien affilié : nous touchons une petite commission si vous achetez, sans surcoût pour vous.
-[20:27:24]   #cuisine #astucecuisine #gadgetcuisine #ustensiles
-[20:27:24] ===== Terminé sans erreur =====
-[20:27:24] 📨 Rapport : rapport.html
+[19:00:53] ===== Routine du jour =====
+[19:00:53] ▶ Photos et prix Amazon
+[19:00:53]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[19:00:53] ▶ Catalogues des marques partenaires (Awin)
+[19:00:53]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[19:00:53] ▶ Mise à jour du site
+[19:00:54]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[19:00:54] ▶ Fabrication de la vidéo du jour
+[19:03:51]   🎬 Vidéo : produit-robot-patissier (8 scènes)
+[19:03:51]   🎙️  Voix off…
+[19:03:51]   🖼️  22 images…
+[19:03:51]   🎞️  Montage…
+[19:03:51]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-robot-patissier.mp4 (33 s)
+[19:03:51] ▶ Publication
+[19:03:51]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[19:03:51] ===== Terminé sans erreur =====
+[19:03:51] 📨 Rapport : rapport.html
