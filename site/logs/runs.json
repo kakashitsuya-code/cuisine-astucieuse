@@ -70,5 +70,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-05T00:01:04.745Z",
+    "durationSec": 696,
+    "simulation": false,
+    "site": true,
+    "video": "guide-top-5-cadeaux-cuisine-noel",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]

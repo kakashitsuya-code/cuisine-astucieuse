@@ -1,17 +1,17 @@
-[19:00:53] ===== Routine du jour =====
-[19:00:53] ▶ Photos et prix Amazon
-[19:00:53]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[19:00:53] ▶ Catalogues des marques partenaires (Awin)
-[19:00:53]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[19:00:53] ▶ Mise à jour du site
-[19:00:54]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[19:00:54] ▶ Fabrication de la vidéo du jour
-[19:03:51]   🎬 Vidéo : produit-robot-patissier (8 scènes)
-[19:03:51]   🎙️  Voix off…
-[19:03:51]   🖼️  22 images…
-[19:03:51]   🎞️  Montage…
-[19:03:51]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-robot-patissier.mp4 (33 s)
-[19:03:51] ▶ Publication
-[19:03:51]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[19:03:51] ===== Terminé sans erreur =====
-[19:03:51] 📨 Rapport : rapport.html
+[00:01:04] ===== Routine du jour =====
+[00:01:04] ▶ Photos et prix Amazon
+[00:01:04]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[00:01:04] ▶ Catalogues des marques partenaires (Awin)
+[00:01:04]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[00:01:04] ▶ Mise à jour du site
+[00:01:04]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[00:01:04] ▶ Fabrication de la vidéo du jour
+[00:12:41]   🎬 Vidéo : guide-top-5-cadeaux-cuisine-noel (7 scènes)
+[00:12:41]   🎙️  Voix off…
+[00:12:41]   🖼️  32 images…
+[00:12:41]   🎞️  Montage…
+[00:12:41]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/guide-top-5-cadeaux-cuisine-noel.mp4 (45 s)
+[00:12:41] ▶ Publication
+[00:12:41]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[00:12:41] ===== Terminé sans erreur =====
+[00:12:41] 📨 Rapport : rapport.html
