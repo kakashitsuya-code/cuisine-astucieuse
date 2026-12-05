@@ -1,17 +1,17 @@
-[00:01:04] ===== Routine du jour =====
-[00:01:04] ▶ Photos et prix Amazon
-[00:01:04]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[00:01:04] ▶ Catalogues des marques partenaires (Awin)
-[00:01:04]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[00:01:04] ▶ Mise à jour du site
-[00:01:04]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[00:01:04] ▶ Fabrication de la vidéo du jour
-[00:12:41]   🎬 Vidéo : guide-top-5-cadeaux-cuisine-noel (7 scènes)
-[00:12:41]   🎙️  Voix off…
-[00:12:41]   🖼️  32 images…
-[00:12:41]   🎞️  Montage…
-[00:12:41]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/guide-top-5-cadeaux-cuisine-noel.mp4 (45 s)
-[00:12:41] ▶ Publication
-[00:12:41]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[00:12:41] ===== Terminé sans erreur =====
-[00:12:41] 📨 Rapport : rapport.html
+[23:24:02] ===== Routine du jour =====
+[23:24:02] ▶ Photos et prix Amazon
+[23:24:02]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[23:24:02] ▶ Catalogues des marques partenaires (Awin)
+[23:24:02]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[23:24:02] ▶ Mise à jour du site
+[23:24:02]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[23:24:02] ▶ Fabrication de la vidéo du jour
+[23:28:04]   🎬 Vidéo : produit-cocotte-fonte (8 scènes)
+[23:28:04]   🎙️  Voix off…
+[23:28:04]   🖼️  24 images…
+[23:28:04]   🎞️  Montage…
+[23:28:04]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-cocotte-fonte.mp4 (33 s)
+[23:28:04] ▶ Publication
+[23:28:04]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[23:28:04] ===== Terminé sans erreur =====
+[23:28:04] 📨 Rapport : rapport.html

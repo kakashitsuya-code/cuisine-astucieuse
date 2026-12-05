@@ -80,5 +80,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-05T23:24:02.205Z",
+    "durationSec": 242,
+    "simulation": false,
+    "site": true,
+    "video": "produit-cocotte-fonte",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]
