@@ -90,5 +90,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-06T23:31:38.993Z",
+    "durationSec": 238,
+    "simulation": false,
+    "site": true,
+    "video": "produit-couteau-chef-inox",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]

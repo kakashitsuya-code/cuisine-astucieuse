@@ -1,17 +1,17 @@
-[23:24:02] ===== Routine du jour =====
-[23:24:02] ▶ Photos et prix Amazon
-[23:24:02]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[23:24:02] ▶ Catalogues des marques partenaires (Awin)
-[23:24:02]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[23:24:02] ▶ Mise à jour du site
-[23:24:02]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[23:24:02] ▶ Fabrication de la vidéo du jour
-[23:28:04]   🎬 Vidéo : produit-cocotte-fonte (8 scènes)
-[23:28:04]   🎙️  Voix off…
-[23:28:04]   🖼️  24 images…
-[23:28:04]   🎞️  Montage…
-[23:28:04]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-cocotte-fonte.mp4 (33 s)
-[23:28:04] ▶ Publication
-[23:28:04]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[23:28:04] ===== Terminé sans erreur =====
-[23:28:04] 📨 Rapport : rapport.html
+[23:31:38] ===== Routine du jour =====
+[23:31:39] ▶ Photos et prix Amazon
+[23:31:39]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[23:31:39] ▶ Catalogues des marques partenaires (Awin)
+[23:31:39]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[23:31:39] ▶ Mise à jour du site
+[23:31:39]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[23:31:39] ▶ Fabrication de la vidéo du jour
+[23:35:36]   🎬 Vidéo : produit-couteau-chef-inox (8 scènes)
+[23:35:36]   🎙️  Voix off…
+[23:35:36]   🖼️  24 images…
+[23:35:36]   🎞️  Montage…
+[23:35:36]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-couteau-chef-inox.mp4 (33 s)
+[23:35:36] ▶ Publication
+[23:35:36]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[23:35:36] ===== Terminé sans erreur =====
+[23:35:36] 📨 Rapport : rapport.html
