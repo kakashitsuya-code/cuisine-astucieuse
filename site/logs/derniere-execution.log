@@ -1,17 +1,17 @@
-[23:31:38] ===== Routine du jour =====
-[23:31:39] ▶ Photos et prix Amazon
-[23:31:39]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[23:31:39] ▶ Catalogues des marques partenaires (Awin)
-[23:31:39]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[23:31:39] ▶ Mise à jour du site
-[23:31:39]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[23:31:39] ▶ Fabrication de la vidéo du jour
-[23:35:36]   🎬 Vidéo : produit-couteau-chef-inox (8 scènes)
-[23:35:36]   🎙️  Voix off…
-[23:35:36]   🖼️  24 images…
-[23:35:36]   🎞️  Montage…
-[23:35:36]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-couteau-chef-inox.mp4 (33 s)
-[23:35:36] ▶ Publication
-[23:35:36]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[23:35:36] ===== Terminé sans erreur =====
-[23:35:36] 📨 Rapport : rapport.html
+[05:46:11] ===== Routine du jour =====
+[05:46:11] ▶ Photos et prix Amazon
+[05:46:11]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[05:46:11] ▶ Catalogues des marques partenaires (Awin)
+[05:46:11]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[05:46:11] ▶ Mise à jour du site
+[05:46:11]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[05:46:11] ▶ Fabrication de la vidéo du jour
+[05:49:48]   🎬 Vidéo : produit-poele-antiadhesive (8 scènes)
+[05:49:48]   🎙️  Voix off…
+[05:49:48]   🖼️  22 images…
+[05:49:48]   🎞️  Montage…
+[05:49:48]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-poele-antiadhesive.mp4 (34 s)
+[05:49:48] ▶ Publication
+[05:49:48]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[05:49:48] ===== Terminé sans erreur =====
+[05:49:48] 📨 Rapport : rapport.html
