@@ -110,5 +110,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-09T02:52:00.989Z",
+    "durationSec": 814,
+    "simulation": false,
+    "site": true,
+    "video": "guide-top-5-pour-cuisiner-sain",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]

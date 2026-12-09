@@ -1,17 +1,17 @@
-[05:46:11] ===== Routine du jour =====
-[05:46:11] ▶ Photos et prix Amazon
-[05:46:11]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[05:46:11] ▶ Catalogues des marques partenaires (Awin)
-[05:46:11]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[05:46:11] ▶ Mise à jour du site
-[05:46:11]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[05:46:11] ▶ Fabrication de la vidéo du jour
-[05:49:48]   🎬 Vidéo : produit-poele-antiadhesive (8 scènes)
-[05:49:48]   🎙️  Voix off…
-[05:49:48]   🖼️  22 images…
-[05:49:48]   🎞️  Montage…
-[05:49:48]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-poele-antiadhesive.mp4 (34 s)
-[05:49:48] ▶ Publication
-[05:49:48]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[05:49:48] ===== Terminé sans erreur =====
-[05:49:48] 📨 Rapport : rapport.html
+[02:52:00] ===== Routine du jour =====
+[02:52:01] ▶ Photos et prix Amazon
+[02:52:01]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[02:52:01] ▶ Catalogues des marques partenaires (Awin)
+[02:52:01]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[02:52:01] ▶ Mise à jour du site
+[02:52:01]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[02:52:01] ▶ Fabrication de la vidéo du jour
+[03:05:34]   🎬 Vidéo : guide-top-5-pour-cuisiner-sain (7 scènes)
+[03:05:34]   🎙️  Voix off…
+[03:05:34]   🖼️  35 images…
+[03:05:34]   🎞️  Montage…
+[03:05:34]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/guide-top-5-pour-cuisiner-sain.mp4 (50 s)
+[03:05:34] ▶ Publication
+[03:05:34]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[03:05:34] ===== Terminé sans erreur =====
+[03:05:34] 📨 Rapport : rapport.html
