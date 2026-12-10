@@ -120,5 +120,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-10T07:03:59.361Z",
+    "durationSec": 173,
+    "simulation": false,
+    "site": true,
+    "video": "produit-mousseur-lait",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]
