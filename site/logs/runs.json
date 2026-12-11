@@ -130,5 +130,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-11T08:38:33.872Z",
+    "durationSec": 142,
+    "simulation": false,
+    "site": true,
+    "video": "produit-hachoir-manuel-tirette",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]

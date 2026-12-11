@@ -1,17 +1,17 @@
-[07:03:59] ===== Routine du jour =====
-[07:03:59] ▶ Photos et prix Amazon
-[07:03:59]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[07:03:59] ▶ Catalogues des marques partenaires (Awin)
-[07:03:59]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[07:03:59] ▶ Mise à jour du site
-[07:03:59]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[07:03:59] ▶ Fabrication de la vidéo du jour
-[07:06:52]   🎬 Vidéo : produit-mousseur-lait (8 scènes)
-[07:06:52]   🎙️  Voix off…
-[07:06:52]   🖼️  21 images…
-[07:06:52]   🎞️  Montage…
-[07:06:52]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-mousseur-lait.mp4 (31 s)
-[07:06:52] ▶ Publication
-[07:06:52]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[07:06:52] ===== Terminé sans erreur =====
-[07:06:52] 📨 Rapport : rapport.html
+[08:38:33] ===== Routine du jour =====
+[08:38:33] ▶ Photos et prix Amazon
+[08:38:33]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[08:38:33] ▶ Catalogues des marques partenaires (Awin)
+[08:38:33]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[08:38:33] ▶ Mise à jour du site
+[08:38:33]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[08:38:33] ▶ Fabrication de la vidéo du jour
+[08:40:56]   🎬 Vidéo : produit-hachoir-manuel-tirette (8 scènes)
+[08:40:56]   🎙️  Voix off…
+[08:40:56]   🖼️  20 images…
+[08:40:56]   🎞️  Montage…
+[08:40:56]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-hachoir-manuel-tirette.mp4 (31 s)
+[08:40:56] ▶ Publication
+[08:40:56]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[08:40:56] ===== Terminé sans erreur =====
+[08:40:56] 📨 Rapport : rapport.html
