@@ -140,5 +140,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-12T08:55:13.927Z",
+    "durationSec": 174,
+    "simulation": false,
+    "site": true,
+    "video": "produit-tapis-cuisson",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]

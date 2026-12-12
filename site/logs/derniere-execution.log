@@ -1,17 +1,17 @@
-[08:38:33] ===== Routine du jour =====
-[08:38:33] ▶ Photos et prix Amazon
-[08:38:33]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[08:38:33] ▶ Catalogues des marques partenaires (Awin)
-[08:38:33]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[08:38:33] ▶ Mise à jour du site
-[08:38:33]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[08:38:33] ▶ Fabrication de la vidéo du jour
-[08:40:56]   🎬 Vidéo : produit-hachoir-manuel-tirette (8 scènes)
-[08:40:56]   🎙️  Voix off…
-[08:40:56]   🖼️  20 images…
-[08:40:56]   🎞️  Montage…
-[08:40:56]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-hachoir-manuel-tirette.mp4 (31 s)
-[08:40:56] ▶ Publication
-[08:40:56]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[08:40:56] ===== Terminé sans erreur =====
-[08:40:56] 📨 Rapport : rapport.html
+[08:55:13] ===== Routine du jour =====
+[08:55:13] ▶ Photos et prix Amazon
+[08:55:13]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[08:55:13] ▶ Catalogues des marques partenaires (Awin)
+[08:55:14]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[08:55:14] ▶ Mise à jour du site
+[08:55:14]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[08:55:14] ▶ Fabrication de la vidéo du jour
+[08:58:07]   🎬 Vidéo : produit-tapis-cuisson (8 scènes)
+[08:58:07]   🎙️  Voix off…
+[08:58:07]   🖼️  21 images…
+[08:58:07]   🎞️  Montage…
+[08:58:07]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-tapis-cuisson.mp4 (32 s)
+[08:58:07] ▶ Publication
+[08:58:07]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[08:58:07] ===== Terminé sans erreur =====
+[08:58:07] 📨 Rapport : rapport.html
