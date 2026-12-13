@@ -150,5 +150,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-13T07:00:05.440Z",
+    "durationSec": 837,
+    "simulation": false,
+    "site": true,
+    "video": "guide-top-5-rangement-petite-cuisine",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]

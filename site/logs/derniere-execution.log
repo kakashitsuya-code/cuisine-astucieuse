@@ -1,17 +1,17 @@
-[08:55:13] ===== Routine du jour =====
-[08:55:13] ▶ Photos et prix Amazon
-[08:55:13]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[08:55:13] ▶ Catalogues des marques partenaires (Awin)
-[08:55:14]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[08:55:14] ▶ Mise à jour du site
-[08:55:14]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[08:55:14] ▶ Fabrication de la vidéo du jour
-[08:58:07]   🎬 Vidéo : produit-tapis-cuisson (8 scènes)
-[08:58:07]   🎙️  Voix off…
-[08:58:07]   🖼️  21 images…
-[08:58:07]   🎞️  Montage…
-[08:58:07]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-tapis-cuisson.mp4 (32 s)
-[08:58:07] ▶ Publication
-[08:58:07]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[08:58:07] ===== Terminé sans erreur =====
-[08:58:07] 📨 Rapport : rapport.html
+[07:00:05] ===== Routine du jour =====
+[07:00:05] ▶ Photos et prix Amazon
+[07:00:05]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[07:00:05] ▶ Catalogues des marques partenaires (Awin)
+[07:00:05]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[07:00:05] ▶ Mise à jour du site
+[07:00:05]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[07:00:05] ▶ Fabrication de la vidéo du jour
+[07:14:02]   🎬 Vidéo : guide-top-5-rangement-petite-cuisine (7 scènes)
+[07:14:02]   🎙️  Voix off…
+[07:14:02]   🖼️  36 images…
+[07:14:02]   🎞️  Montage…
+[07:14:02]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/guide-top-5-rangement-petite-cuisine.mp4 (53 s)
+[07:14:02] ▶ Publication
+[07:14:02]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[07:14:02] ===== Terminé sans erreur =====
+[07:14:02] 📨 Rapport : rapport.html
