@@ -160,5 +160,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-14T07:08:49.495Z",
+    "durationSec": 140,
+    "simulation": false,
+    "site": true,
+    "video": "produit-extracteur-jus",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]
