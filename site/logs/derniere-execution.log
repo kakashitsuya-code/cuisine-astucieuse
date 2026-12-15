@@ -1,17 +1,17 @@
-[07:08:49] ===== Routine du jour =====
-[07:08:49] ▶ Photos et prix Amazon
-[07:08:49]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[07:08:49] ▶ Catalogues des marques partenaires (Awin)
-[07:08:49]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[07:08:49] ▶ Mise à jour du site
-[07:08:49]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[07:08:49] ▶ Fabrication de la vidéo du jour
-[07:11:09]   🎬 Vidéo : produit-extracteur-jus (8 scènes)
-[07:11:09]   🎙️  Voix off…
-[07:11:09]   🖼️  21 images…
-[07:11:09]   🎞️  Montage…
-[07:11:09]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-extracteur-jus.mp4 (32 s)
-[07:11:09] ▶ Publication
-[07:11:09]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[07:11:09] ===== Terminé sans erreur =====
-[07:11:09] 📨 Rapport : rapport.html
+[13:26:27] ===== Routine du jour =====
+[13:26:27] ▶ Photos et prix Amazon
+[13:26:27]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[13:26:27] ▶ Catalogues des marques partenaires (Awin)
+[13:26:27]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[13:26:27] ▶ Mise à jour du site
+[13:26:27]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[13:26:27] ▶ Fabrication de la vidéo du jour
+[13:29:29]   🎬 Vidéo : produit-planche-decouper-bambou (8 scènes)
+[13:29:29]   🎙️  Voix off…
+[13:29:29]   🖼️  22 images…
+[13:29:29]   🎞️  Montage…
+[13:29:29]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-planche-decouper-bambou.mp4 (31 s)
+[13:29:29] ▶ Publication
+[13:29:29]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[13:29:29] ===== Terminé sans erreur =====
+[13:29:29] 📨 Rapport : rapport.html

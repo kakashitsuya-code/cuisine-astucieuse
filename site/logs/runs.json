@@ -170,5 +170,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-15T13:26:27.650Z",
+    "durationSec": 182,
+    "simulation": false,
+    "site": true,
+    "video": "produit-planche-decouper-bambou",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]
