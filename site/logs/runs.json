@@ -190,5 +190,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-16T23:29:57.249Z",
+    "durationSec": 818,
+    "simulation": false,
+    "site": true,
+    "video": "guide-top-5-cafe-maison",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]

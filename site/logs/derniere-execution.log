@@ -1,17 +1,17 @@
-[08:08:10] ===== Routine du jour =====
-[08:08:10] ▶ Photos et prix Amazon
-[08:08:10]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[08:08:10] ▶ Catalogues des marques partenaires (Awin)
-[08:08:10]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[08:08:10] ▶ Mise à jour du site
-[08:08:10]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[08:08:10] ▶ Fabrication de la vidéo du jour
-[08:10:38]   🎬 Vidéo : produit-fouet-electrique (8 scènes)
-[08:10:38]   🎙️  Voix off…
-[08:10:38]   🖼️  20 images…
-[08:10:38]   🎞️  Montage…
-[08:10:38]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-fouet-electrique.mp4 (31 s)
-[08:10:38] ▶ Publication
-[08:10:38]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[08:10:38] ===== Terminé sans erreur =====
-[08:10:38] 📨 Rapport : rapport.html
+[23:29:57] ===== Routine du jour =====
+[23:29:57] ▶ Photos et prix Amazon
+[23:29:57]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[23:29:57] ▶ Catalogues des marques partenaires (Awin)
+[23:29:57]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[23:29:57] ▶ Mise à jour du site
+[23:29:57]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[23:29:57] ▶ Fabrication de la vidéo du jour
+[23:43:35]   🎬 Vidéo : guide-top-5-cafe-maison (7 scènes)
+[23:43:35]   🎙️  Voix off…
+[23:43:35]   🖼️  36 images…
+[23:43:35]   🎞️  Montage…
+[23:43:35]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/guide-top-5-cafe-maison.mp4 (48 s)
+[23:43:35] ▶ Publication
+[23:43:35]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[23:43:35] ===== Terminé sans erreur =====
+[23:43:35] 📨 Rapport : rapport.html
