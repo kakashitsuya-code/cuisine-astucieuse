@@ -1,17 +1,17 @@
-[23:29:57] ===== Routine du jour =====
-[23:29:57] ▶ Photos et prix Amazon
-[23:29:57]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[23:29:57] ▶ Catalogues des marques partenaires (Awin)
-[23:29:57]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[23:29:57] ▶ Mise à jour du site
-[23:29:57]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[23:29:57] ▶ Fabrication de la vidéo du jour
-[23:43:35]   🎬 Vidéo : guide-top-5-cafe-maison (7 scènes)
-[23:43:35]   🎙️  Voix off…
-[23:43:35]   🖼️  36 images…
-[23:43:35]   🎞️  Montage…
-[23:43:35]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/guide-top-5-cafe-maison.mp4 (48 s)
-[23:43:35] ▶ Publication
-[23:43:35]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[23:43:35] ===== Terminé sans erreur =====
-[23:43:35] 📨 Rapport : rapport.html
+[21:25:56] ===== Routine du jour =====
+[21:25:56] ▶ Photos et prix Amazon
+[21:25:56]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[21:25:56] ▶ Catalogues des marques partenaires (Awin)
+[21:25:56]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[21:25:56] ▶ Mise à jour du site
+[21:25:56]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[21:25:56] ▶ Fabrication de la vidéo du jour
+[21:28:52]   🎬 Vidéo : produit-bouilloire-temperature (8 scènes)
+[21:28:52]   🎙️  Voix off…
+[21:28:52]   🖼️  21 images…
+[21:28:52]   🎞️  Montage…
+[21:28:52]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-bouilloire-temperature.mp4 (32 s)
+[21:28:52] ▶ Publication
+[21:28:52]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[21:28:52] ===== Terminé sans erreur =====
+[21:28:52] 📨 Rapport : rapport.html

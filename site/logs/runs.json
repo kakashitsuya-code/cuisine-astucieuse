@@ -200,5 +200,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-17T21:25:56.638Z",
+    "durationSec": 175,
+    "simulation": false,
+    "site": true,
+    "video": "produit-bouilloire-temperature",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]
