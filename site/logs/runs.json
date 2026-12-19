@@ -220,5 +220,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-19T20:26:11.551Z",
+    "durationSec": 150,
+    "simulation": false,
+    "site": true,
+    "video": "produit-machine-sous-vide",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]

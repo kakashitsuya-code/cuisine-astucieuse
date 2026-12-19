@@ -1,17 +1,17 @@
-[21:16:57] ===== Routine du jour =====
-[21:16:57] ▶ Photos et prix Amazon
-[21:16:57]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[21:16:57] ▶ Catalogues des marques partenaires (Awin)
-[21:16:57]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[21:16:57] ▶ Mise à jour du site
-[21:16:57]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[21:16:57] ▶ Fabrication de la vidéo du jour
-[21:20:00]   🎬 Vidéo : produit-rape-zestes-parmesan (8 scènes)
-[21:20:00]   🎙️  Voix off…
-[21:20:00]   🖼️  22 images…
-[21:20:00]   🎞️  Montage…
-[21:20:00]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-rape-zestes-parmesan.mp4 (32 s)
-[21:20:00] ▶ Publication
-[21:20:00]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[21:20:00] ===== Terminé sans erreur =====
-[21:20:00] 📨 Rapport : rapport.html
+[20:26:11] ===== Routine du jour =====
+[20:26:11] ▶ Photos et prix Amazon
+[20:26:11]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[20:26:11] ▶ Catalogues des marques partenaires (Awin)
+[20:26:11]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[20:26:11] ▶ Mise à jour du site
+[20:26:11]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[20:26:11] ▶ Fabrication de la vidéo du jour
+[20:28:41]   🎬 Vidéo : produit-machine-sous-vide (8 scènes)
+[20:28:41]   🎙️  Voix off…
+[20:28:41]   🖼️  22 images…
+[20:28:41]   🎞️  Montage…
+[20:28:41]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-machine-sous-vide.mp4 (34 s)
+[20:28:41] ▶ Publication
+[20:28:41]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[20:28:41] ===== Terminé sans erreur =====
+[20:28:41] 📨 Rapport : rapport.html
