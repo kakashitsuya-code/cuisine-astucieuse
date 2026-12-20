@@ -230,5 +230,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-20T20:38:22.803Z",
+    "durationSec": 776,
+    "simulation": false,
+    "site": true,
+    "video": "guide-top-5-patisserie-debutant",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]
