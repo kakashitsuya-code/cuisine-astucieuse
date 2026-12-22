@@ -250,5 +250,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-22T22:16:58.221Z",
+    "durationSec": 228,
+    "simulation": false,
+    "site": true,
+    "video": "produit-egouttoir-pliable",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]

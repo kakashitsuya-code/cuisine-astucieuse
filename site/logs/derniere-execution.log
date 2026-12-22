@@ -1,17 +1,17 @@
-[23:45:16] ===== Routine du jour =====
-[23:45:16] ▶ Photos et prix Amazon
-[23:45:16]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[23:45:16] ▶ Catalogues des marques partenaires (Awin)
-[23:45:16]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[23:45:16] ▶ Mise à jour du site
-[23:45:16]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[23:45:16] ▶ Fabrication de la vidéo du jour
-[23:47:46]   🎬 Vidéo : produit-cafetiere-piston (8 scènes)
-[23:47:46]   🎙️  Voix off…
-[23:47:46]   🖼️  22 images…
-[23:47:46]   🎞️  Montage…
-[23:47:46]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-cafetiere-piston.mp4 (33 s)
-[23:47:46] ▶ Publication
-[23:47:46]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[23:47:46] ===== Terminé sans erreur =====
-[23:47:46] 📨 Rapport : rapport.html
+[22:16:58] ===== Routine du jour =====
+[22:16:58] ▶ Photos et prix Amazon
+[22:16:58]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[22:16:58] ▶ Catalogues des marques partenaires (Awin)
+[22:16:58]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[22:16:58] ▶ Mise à jour du site
+[22:16:58]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[22:16:58] ▶ Fabrication de la vidéo du jour
+[22:20:45]   🎬 Vidéo : produit-egouttoir-pliable (8 scènes)
+[22:20:45]   🎙️  Voix off…
+[22:20:45]   🖼️  23 images…
+[22:20:45]   🎞️  Montage…
+[22:20:45]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-egouttoir-pliable.mp4 (33 s)
+[22:20:45] ▶ Publication
+[22:20:45]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[22:20:45] ===== Terminé sans erreur =====
+[22:20:45] 📨 Rapport : rapport.html
