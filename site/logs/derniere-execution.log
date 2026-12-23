@@ -1,17 +1,17 @@
-[22:16:58] ===== Routine du jour =====
-[22:16:58] ▶ Photos et prix Amazon
-[22:16:58]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[22:16:58] ▶ Catalogues des marques partenaires (Awin)
-[22:16:58]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[22:16:58] ▶ Mise à jour du site
-[22:16:58]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[22:16:58] ▶ Fabrication de la vidéo du jour
-[22:20:45]   🎬 Vidéo : produit-egouttoir-pliable (8 scènes)
-[22:20:45]   🎙️  Voix off…
-[22:20:45]   🖼️  23 images…
-[22:20:45]   🎞️  Montage…
-[22:20:45]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-egouttoir-pliable.mp4 (33 s)
-[22:20:45] ▶ Publication
-[22:20:45]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[22:20:45] ===== Terminé sans erreur =====
-[22:20:45] 📨 Rapport : rapport.html
+[22:02:17] ===== Routine du jour =====
+[22:02:17] ▶ Photos et prix Amazon
+[22:02:17]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[22:02:17] ▶ Catalogues des marques partenaires (Awin)
+[22:02:17]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[22:02:17] ▶ Mise à jour du site
+[22:02:17]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[22:02:17] ▶ Fabrication de la vidéo du jour
+[22:05:42]   🎬 Vidéo : produit-spatules-silicone (8 scènes)
+[22:05:42]   🎙️  Voix off…
+[22:05:42]   🖼️  23 images…
+[22:05:42]   🎞️  Montage…
+[22:05:42]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-spatules-silicone.mp4 (31 s)
+[22:05:42] ▶ Publication
+[22:05:42]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[22:05:42] ===== Terminé sans erreur =====
+[22:05:42] 📨 Rapport : rapport.html

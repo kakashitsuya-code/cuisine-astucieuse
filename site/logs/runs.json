@@ -260,5 +260,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-23T22:02:17.519Z",
+    "durationSec": 205,
+    "simulation": false,
+    "site": true,
+    "video": "produit-spatules-silicone",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]
