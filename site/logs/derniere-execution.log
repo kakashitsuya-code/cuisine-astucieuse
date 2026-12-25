@@ -1,17 +1,17 @@
-[22:06:26] ===== Routine du jour =====
-[22:06:26] ▶ Photos et prix Amazon
-[22:06:26]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[22:06:26] ▶ Catalogues des marques partenaires (Awin)
-[22:06:26]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[22:06:26] ▶ Mise à jour du site
-[22:06:27]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[22:06:27] ▶ Fabrication de la vidéo du jour
-[22:20:10]   🎬 Vidéo : guide-top-5-premiere-cuisine (7 scènes)
-[22:20:10]   🎙️  Voix off…
-[22:20:10]   🖼️  36 images…
-[22:20:10]   🎞️  Montage…
-[22:20:10]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/guide-top-5-premiere-cuisine.mp4 (56 s)
-[22:20:10] ▶ Publication
-[22:20:10]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[22:20:10] ===== Terminé sans erreur =====
-[22:20:10] 📨 Rapport : rapport.html
+[22:03:09] ===== Routine du jour =====
+[22:03:09] ▶ Photos et prix Amazon
+[22:03:09]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[22:03:09] ▶ Catalogues des marques partenaires (Awin)
+[22:03:09]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[22:03:09] ▶ Mise à jour du site
+[22:03:09]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[22:03:09] ▶ Fabrication de la vidéo du jour
+[22:06:34]   🎬 Vidéo : produit-eplucheur-julienne (8 scènes)
+[22:06:34]   🎙️  Voix off…
+[22:06:34]   🖼️  23 images…
+[22:06:34]   🎞️  Montage…
+[22:06:34]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-eplucheur-julienne.mp4 (32 s)
+[22:06:34] ▶ Publication
+[22:06:34]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[22:06:34] ===== Terminé sans erreur =====
+[22:06:34] 📨 Rapport : rapport.html
