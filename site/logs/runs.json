@@ -290,5 +290,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-26T21:01:39.128Z",
+    "durationSec": 143,
+    "simulation": false,
+    "site": true,
+    "video": "produit-moules-silicone",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]
