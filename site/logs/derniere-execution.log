@@ -1,17 +1,17 @@
-[21:01:39] ===== Routine du jour =====
-[21:01:39] ▶ Photos et prix Amazon
-[21:01:39]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[21:01:39] ▶ Catalogues des marques partenaires (Awin)
-[21:01:39]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[21:01:39] ▶ Mise à jour du site
-[21:01:39]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[21:01:39] ▶ Fabrication de la vidéo du jour
-[21:04:02]   🎬 Vidéo : produit-moules-silicone (8 scènes)
-[21:04:02]   🎙️  Voix off…
-[21:04:02]   🖼️  20 images…
-[21:04:02]   🎞️  Montage…
-[21:04:02]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-moules-silicone.mp4 (31 s)
-[21:04:02] ▶ Publication
-[21:04:02]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[21:04:02] ===== Terminé sans erreur =====
-[21:04:02] 📨 Rapport : rapport.html
+[21:31:59] ===== Routine du jour =====
+[21:31:59] ▶ Photos et prix Amazon
+[21:31:59]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[21:31:59] ▶ Catalogues des marques partenaires (Awin)
+[21:31:59]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[21:31:59] ▶ Mise à jour du site
+[21:31:59]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[21:31:59] ▶ Fabrication de la vidéo du jour
+[21:34:14]   🎬 Vidéo : produit-lavettes-microfibre (8 scènes)
+[21:34:14]   🎙️  Voix off…
+[21:34:14]   🖼️  20 images…
+[21:34:14]   🎞️  Montage…
+[21:34:14]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-lavettes-microfibre.mp4 (31 s)
+[21:34:14] ▶ Publication
+[21:34:14]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[21:34:14] ===== Terminé sans erreur =====
+[21:34:14] 📨 Rapport : rapport.html
