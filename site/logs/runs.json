@@ -330,5 +330,15 @@
     "published": [],
     "errors": [],
     "ok": true
+  },
+  {
+    "date": "2026-12-30T22:52:58.836Z",
+    "durationSec": 173,
+    "simulation": false,
+    "site": true,
+    "video": "produit-bouteille-isotherme",
+    "published": [],
+    "errors": [],
+    "ok": true
   }
 ]
