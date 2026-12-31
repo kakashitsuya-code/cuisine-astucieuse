@@ -1,17 +1,17 @@
-[22:52:58] ===== Routine du jour =====
-[22:52:58] ▶ Photos et prix Amazon
-[22:52:58]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[22:52:58] ▶ Catalogues des marques partenaires (Awin)
-[22:52:58]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[22:52:58] ▶ Mise à jour du site
-[22:52:59]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[22:52:59] ▶ Fabrication de la vidéo du jour
-[22:55:52]   🎬 Vidéo : produit-bouteille-isotherme (8 scènes)
-[22:55:52]   🎙️  Voix off…
-[22:55:52]   🖼️  22 images…
-[22:55:52]   🎞️  Montage…
-[22:55:52]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-bouteille-isotherme.mp4 (32 s)
-[22:55:52] ▶ Publication
-[22:55:52]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[22:55:52] ===== Terminé sans erreur =====
-[22:55:52] 📨 Rapport : rapport.html
+[22:46:33] ===== Routine du jour =====
+[22:46:33] ▶ Photos et prix Amazon
+[22:46:33]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[22:46:33] ▶ Catalogues des marques partenaires (Awin)
+[22:46:33]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[22:46:33] ▶ Mise à jour du site
+[22:46:33]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[22:46:33] ▶ Fabrication de la vidéo du jour
+[22:49:01]   🎬 Vidéo : produit-cuiseur-vapeur (8 scènes)
+[22:49:01]   🎙️  Voix off…
+[22:49:01]   🖼️  20 images…
+[22:49:01]   🎞️  Montage…
+[22:49:01]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-cuiseur-vapeur.mp4 (32 s)
+[22:49:01] ▶ Publication
+[22:49:01]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[22:49:01] ===== Terminé sans erreur =====
+[22:49:01] 📨 Rapport : rapport.html
