@@ -1,17 +1,17 @@
-[22:46:33] ===== Routine du jour =====
-[22:46:33] ▶ Photos et prix Amazon
-[22:46:33]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
-[22:46:33] ▶ Catalogues des marques partenaires (Awin)
-[22:46:33]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
-[22:46:33] ▶ Mise à jour du site
-[22:46:33]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
-[22:46:33] ▶ Fabrication de la vidéo du jour
-[22:49:01]   🎬 Vidéo : produit-cuiseur-vapeur (8 scènes)
-[22:49:01]   🎙️  Voix off…
-[22:49:01]   🖼️  20 images…
-[22:49:01]   🎞️  Montage…
-[22:49:01]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/produit-cuiseur-vapeur.mp4 (32 s)
-[22:49:01] ▶ Publication
-[22:49:01]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
-[22:49:01] ===== Terminé sans erreur =====
-[22:49:01] 📨 Rapport : rapport.html
+[22:51:06] ===== Routine du jour =====
+[22:51:06] ▶ Photos et prix Amazon
+[22:51:06]   ℹ️ API Amazon non connectée : le site affiche des gammes de budget.
+[22:51:06] ▶ Catalogues des marques partenaires (Awin)
+[22:51:06]   ℹ️ Awin non connecté : aucun produit de marque partenaire.
+[22:51:06] ▶ Mise à jour du site
+[22:51:06]   Site généré dans dist/ : 61 produits, 6 catégories, 8 guides, 80 pages.
+[22:51:06] ▶ Fabrication de la vidéo du jour
+[23:02:40]   🎬 Vidéo : guide-top-5-cadeaux-cuisine-noel (7 scènes)
+[23:02:40]   🎙️  Voix off…
+[23:02:40]   🖼️  32 images…
+[23:02:40]   🎞️  Montage…
+[23:02:40]   ✅ /home/runner/work/cuisine-astucieuse/cuisine-astucieuse/site/video/out/guide-top-5-cadeaux-cuisine-noel.mp4 (45 s)
+[23:02:40] ▶ Publication
+[23:02:40]   ℹ️  Aucune plateforme activée dans config.json (publish.youtube.enabled / publish.facebook.enabled).
+[23:02:40] ===== Terminé sans erreur =====
+[23:02:40] 📨 Rapport : rapport.html
